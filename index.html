@@ -4,85 +4,96 @@
   <meta charset="UTF-8" />
   <meta name="robots" content="noindex, nofollow" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pixel 9 → Pixel 11（ahamo）行動着火カラー手順書</title>
-  <meta name="description" content="行動科学・認知心理学ナッジ搭載：たった25分・時給40万円相当で17万円浮く、迷わない完全1本道カラー手順書" />
+  <title>スマホ買い替え「3ステップ逆転プラン」図解教科書（12/26最新版）</title>
+  <meta name="description" content="分割審査に落ちても大丈夫。小学生でもわかる赤丸タップ図解・実機写真・公式直リンク付きの3ステップ逆転プラン教科書（個人専用・検索非公開）" />
   <style>
     :root {
-      --bg-page: #f5f7fb;
+      --bg-page: #faf7f2;
       --bg-card: #ffffff;
-      --text-main: #101828;
-      --text-sub: #475467;
-      --text-muted: #667085;
-      --border-soft: #e4e7ec;
+      --bg-soft: #f4f1ea;
+      --ink: #17202a;
+      --ink-sub: #3e4c59;
+      --ink-muted: #616e7c;
+      --line: #e4ded3;
 
-      --d1-main: #1d4ed8;
-      --d1-soft: #eff6ff;
-      --d1-mid: #bfdbfe;
+      --s1: #0369a1;
+      --s1-soft: #f0f9ff;
+      --s1-line: #bae6fd;
 
-      --d2-main: #047857;
-      --d2-soft: #ecfdf5;
-      --d2-mid: #a7f3d0;
+      --s2: #047857;
+      --s2-soft: #ecfdf5;
+      --s2-line: #a7f3d0;
 
-      --d3-main: #b45309;
-      --d3-soft: #fffbeb;
-      --d3-mid: #fde68a;
+      --s3: #c2410c;
+      --s3-soft: #fff7ed;
+      --s3-line: #fed7aa;
 
-      --d4-main: #0f766e;
-      --d4-soft: #f0fdfa;
-      --d4-mid: #99f6e4;
+      --red: #dc2626;
+      --red-soft: #fef2f2;
+      --red-line: #fecaca;
 
-      --danger-main: #dc2626;
-      --danger-soft: #fef2f2;
-      --danger-border: #fecaca;
+      --gold: #a16207;
+      --gold-soft: #fefce8;
+      --gold-line: #fde047;
 
-      --warn-main: #d97706;
-      --warn-soft: #fffbeb;
-      --warn-border: #fde68a;
+      --done-bg: #f0fdf4;
+      --done-line: #86efac;
 
-      --tip-main: #0369a1;
-      --tip-soft: #f0f9ff;
-      --tip-border: #bae6fd;
-
-      --done-soft: #f0fdf4;
-      --done-border: #86efac;
+      --radius: 16px;
+      --radius-sm: 12px;
+      --shadow: 0 2px 10px rgba(23, 32, 42, 0.05);
+      --shadow-md: 0 8px 24px rgba(23, 32, 42, 0.08);
     }
 
     * {
       box-sizing: border-box;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
       padding: 0;
-      background-color: var(--bg-page);
-      color: var(--text-main);
-      font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "BIZ UDPGothic", "Yu Gothic UI", "Meiryo", "Noto Sans CJK JP", "Noto Sans JP", system-ui, -apple-system, sans-serif;
-      line-height: 1.7;
+      background: var(--bg-page);
+      color: var(--ink);
+      font-family: "BIZ UDPGothic", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Meiryo", "Noto Sans CJK JP", system-ui, -apple-system, sans-serif;
       font-size: 15px;
+      line-height: 1.75;
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Sticky Top Progress & Reward Bar */
-    .sticky-bar {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(255, 255, 255, 0.97);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border-soft);
-      box-shadow: 0 3px 12px rgba(16, 24, 40, 0.06);
-      padding: 10px 16px;
+    a {
+      color: var(--s1);
     }
 
-    .sticky-inner {
-      max-width: 880px;
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* ===== Sticky Header Bar ===== */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+      box-shadow: 0 2px 10px rgba(23, 32, 42, 0.05);
+      padding: 10px 14px;
+    }
+
+    .topbar-inner {
+      max-width: 960px;
       margin: 0 auto;
       display: flex;
       flex-direction: column;
       gap: 8px;
     }
 
-    .progress-row {
+    .topbar-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -90,415 +101,281 @@
       flex-wrap: wrap;
     }
 
-    .progress-label {
-      font-weight: 800;
-      font-size: 13px;
-      color: var(--text-main);
+    .prog-wrap {
       display: flex;
       align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .progress-count {
-      display: inline-block;
-      background: #1d4ed8;
-      color: #ffffff;
-      font-size: 12px;
-      font-weight: 800;
-      padding: 2px 10px;
-      border-radius: 999px;
-    }
-
-    .savings-pill {
-      display: inline-block;
-      background: #dcfce7;
-      color: #166534;
-      border: 1px solid #86efac;
-      font-size: 12.5px;
-      font-weight: 800;
-      padding: 2px 10px;
-      border-radius: 999px;
-      transition: transform 0.2s ease;
-    }
-
-    .savings-pill.bump {
-      transform: scale(1.08);
-    }
-
-    .progress-track {
+      gap: 10px;
       flex: 1;
-      min-width: 120px;
+      min-width: 210px;
+    }
+
+    .prog-label {
+      font-weight: 800;
+      font-size: 13px;
+      white-space: nowrap;
+      color: var(--ink);
+    }
+
+    .prog-track {
+      flex: 1;
       height: 10px;
-      background: #e4e7ec;
+      background: #e9e4da;
       border-radius: 999px;
       overflow: hidden;
+      min-width: 80px;
     }
 
-    .progress-fill {
+    .prog-fill {
       height: 100%;
-      width: 12%;
-      background: #16a34a;
+      width: 0%;
+      background: linear-gradient(90deg, #0369a1, #047857, #ea580c);
       border-radius: 999px;
       transition: width 0.3s ease;
     }
 
-    .top-actions {
-      display: flex;
-      gap: 6px;
-      align-items: center;
+    .savings-pill {
+      font-weight: 800;
+      font-size: 12.5px;
+      color: #166534;
+      background: #dcfce7;
+      border: 1px solid #86efac;
+      padding: 4px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: transform 0.2s ease;
     }
 
-    .util-btn {
-      appearance: none;
-      border: 1px solid var(--border-soft);
-      background: #ffffff;
-      color: var(--text-sub);
+    .savings-pill.bump {
+      transform: scale(1.06);
+    }
+
+    .quick-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .mini-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
       font-size: 12px;
       font-weight: 700;
+      text-decoration: none;
+      color: var(--ink-sub);
+      background: var(--bg-soft);
+      border: 1px solid var(--line);
       padding: 5px 10px;
       border-radius: 8px;
       cursor: pointer;
+      font-family: inherit;
+      line-height: 1.2;
       transition: background 0.15s ease, border-color 0.15s ease;
     }
 
-    .util-btn:hover {
-      background: #f9fafb;
-      border-color: #d0d5dd;
+    .mini-btn:hover {
+      background: #ebe6db;
+      border-color: #cfc6b6;
     }
 
-    .filter-tabs {
+    /* ===== Main Container ===== */
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 20px 14px 64px;
       display: flex;
-      gap: 6px;
-      overflow-x: auto;
-      padding-bottom: 2px;
-      scrollbar-width: none;
+      flex-direction: column;
+      gap: 22px;
     }
 
-    .filter-tabs::-webkit-scrollbar {
-      display: none;
+    /* ===== Hero ===== */
+    .hero {
+      background: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 24px 20px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .hero-eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: var(--s3);
+      background: var(--s3-soft);
+      border: 1px solid var(--s3-line);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(22px, 4.4vw, 31px);
+      line-height: 1.32;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+
+    .hero-lead {
+      margin: 0 0 16px;
+      font-size: 15px;
+      color: var(--ink-sub);
+    }
+
+    .hero-art {
+      margin: 0 0 18px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #fff8eb;
+    }
+
+    .hero-art img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+
+    .hero-art-cap {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      padding: 10px 12px;
+      background: #fffdf8;
+      border-top: 1px solid var(--line);
+      font-size: 12.5px;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .hero-art-cap .c1 { color: var(--s1); }
+    .hero-art-cap .c2 { color: var(--s2); }
+    .hero-art-cap .c3 { color: var(--s3); }
+
+    .reasons-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 6px;
+    }
+
+    .reason-item {
+      background: var(--bg-soft);
+      border-radius: 14px;
+      padding: 14px;
+      border: 1px solid var(--line);
+    }
+
+    .reason-num {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
+    }
+
+    .reason-title {
+      font-size: 15px;
+      font-weight: 800;
+      margin: 0 0 6px;
+      color: var(--ink);
+    }
+
+    .reason-text {
+      font-size: 13px;
+      margin: 0;
+      color: var(--ink-sub);
+      line-height: 1.6;
+    }
+
+    /* ===== Tabs ===== */
+    .tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      -webkit-overflow-scrolling: touch;
     }
 
     .tab-btn {
-      appearance: none;
-      border: 1px solid var(--border-soft);
-      background: #ffffff;
-      color: var(--text-sub);
+      flex: 0 0 auto;
+      font-family: inherit;
       font-size: 13px;
-      font-weight: 700;
-      padding: 6px 12px;
-      border-radius: 999px;
-      white-space: nowrap;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-
-    .tab-btn.active[data-day="1"] {
-      background: var(--d1-main);
-      color: #ffffff;
-      border-color: var(--d1-main);
-    }
-    .tab-btn.active[data-day="2"] {
-      background: var(--d2-main);
-      color: #ffffff;
-      border-color: var(--d2-main);
-    }
-    .tab-btn.active[data-day="3"] {
-      background: var(--d3-main);
-      color: #ffffff;
-      border-color: var(--d3-main);
-    }
-    .tab-btn.active[data-day="4"] {
-      background: var(--d4-main);
-      color: #ffffff;
-      border-color: var(--d4-main);
-    }
-    .tab-btn.active[data-day="all"] {
-      background: #101828;
-      color: #ffffff;
-      border-color: #101828;
-    }
-
-    .container {
-      max-width: 880px;
-      margin: 0 auto;
-      padding: 18px 16px 56px;
-    }
-
-    /* Behavioral Ignition Cockpit */
-    .ignition-card {
-      background: #fffbeb;
-      border: 2px solid #f59e0b;
-      border-radius: 16px;
-      padding: 20px 22px;
-      margin-bottom: 18px;
-      box-shadow: 0 6px 20px rgba(217, 119, 6, 0.08);
-    }
-
-    .deadline-banner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px;
-      background: #fef2f2;
-      border: 1px solid #fecaca;
-      border-radius: 12px;
+      font-weight: 800;
       padding: 10px 14px;
-      margin-bottom: 14px;
-    }
-
-    .deadline-left {
-      font-size: 13.5px;
-      font-weight: 800;
-      color: #991b1b;
-    }
-
-    .deadline-clock {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      background: #dc2626;
-      color: #ffffff;
-      font-weight: 800;
-      font-size: 14px;
-      padding: 4px 12px;
-      border-radius: 8px;
-      letter-spacing: 0.02em;
-    }
-
-    .psych-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 10px;
-      margin-bottom: 16px;
-    }
-
-    .psych-box {
-      background: #ffffff;
-      border: 1px solid #fde68a;
       border-radius: 12px;
-      padding: 12px 14px;
-    }
-
-    .psych-kicker {
-      font-size: 11.5px;
-      font-weight: 800;
-      color: #b45309;
-      margin-bottom: 2px;
-    }
-
-    .psych-big {
-      font-size: 18px;
-      font-weight: 900;
-      color: #101828;
-      line-height: 1.3;
-    }
-
-    .psych-sub {
-      font-size: 12px;
-      color: var(--text-sub);
-      margin-top: 3px;
-    }
-
-    /* 60-Second Starter Action + 15-Min Focus Timer */
-    .starter-strip {
-      background: #1d4ed8;
-      color: #ffffff;
-      border-radius: 14px;
-      padding: 16px 18px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-
-    .starter-text {
-      flex: 1;
-      min-width: 240px;
-    }
-
-    .starter-title {
-      font-size: 16px;
-      font-weight: 900;
-      margin: 0 0 4px;
-    }
-
-    .starter-desc {
-      font-size: 13.5px;
-      margin: 0;
-      color: #dbeafe;
-      line-height: 1.5;
-    }
-
-    .starter-actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .ignite-btn {
-      appearance: none;
-      border: none;
-      background: #facc15;
-      color: #0f172a;
-      font-size: 14.5px;
-      font-weight: 900;
-      padding: 11px 18px;
-      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: var(--bg-card);
+      color: var(--ink-sub);
       cursor: pointer;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
-      transition: transform 0.15s ease, background 0.15s ease;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+      box-shadow: var(--shadow);
     }
 
-    .ignite-btn:hover {
-      background: #fde047;
-      transform: translateY(-1px);
+    .tab-btn:hover {
+      background: #f5f2eb;
     }
 
-    .timer-display {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 18px;
-      font-weight: 900;
-      background: rgba(255, 255, 255, 0.16);
-      padding: 7px 14px;
-      border-radius: 10px;
-      display: none;
+    .tab-btn.active[data-tab="all"] {
+      background: var(--ink);
+      color: #ffffff;
+      border-color: var(--ink);
     }
 
-    .relief-note {
-      margin-top: 12px;
-      font-size: 13px;
-      font-weight: 700;
-      color: #78350f;
-      display: flex;
-      align-items: center;
-      gap: 6px;
+    .tab-btn.active[data-tab="1"] {
+      background: var(--s1);
+      color: #ffffff;
+      border-color: var(--s1);
     }
 
-    /* Visual 4-Day Roadmap */
-    .hero-box {
-      background: #ffffff;
-      border: 1px solid var(--border-soft);
-      border-radius: 16px;
-      padding: 16px 20px;
-      box-shadow: 0 2px 10px rgba(16, 24, 40, 0.03);
-      margin-bottom: 18px;
+    .tab-btn.active[data-tab="2"] {
+      background: var(--s2);
+      color: #ffffff;
+      border-color: var(--s2);
     }
 
-    .hero-top-row {
+    .tab-btn.active[data-tab="3"] {
+      background: var(--s3);
+      color: #ffffff;
+      border-color: var(--s3);
+    }
+
+    /* ===== Local Memo Panel ===== */
+    .memo-box {
+      background: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .memo-head {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
+      gap: 8px;
       flex-wrap: wrap;
-      gap: 8px;
       margin-bottom: 10px;
     }
 
-    .hero-title {
+    .memo-head h2 {
       margin: 0;
-      font-size: 17px;
+      font-size: 15px;
       font-weight: 800;
-      color: #0f172a;
     }
 
-    .roadmap {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 8px;
-    }
-
-    @media (max-width: 680px) {
-      .roadmap {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    .road-step {
-      border-radius: 10px;
-      padding: 10px 12px;
-      cursor: pointer;
-      transition: transform 0.15s ease, opacity 0.15s ease;
-    }
-
-    .road-step:hover {
-      transform: translateY(-1px);
-    }
-
-    .road-step.d1 { background: var(--d1-soft); border: 2px solid var(--d1-main); }
-    .road-step.d2 { background: var(--d2-soft); border: 1px solid var(--d2-mid); }
-    .road-step.d3 { background: var(--d3-soft); border: 1px solid var(--d3-mid); }
-    .road-step.d4 { background: var(--d4-soft); border: 1px solid var(--d4-mid); }
-
-    .road-badge {
-      display: inline-block;
-      font-size: 11px;
-      font-weight: 800;
-      padding: 2px 8px;
-      border-radius: 999px;
-      color: #ffffff;
-      margin-bottom: 4px;
-    }
-    .d1 .road-badge { background: var(--d1-main); }
-    .d2 .road-badge { background: var(--d2-main); }
-    .d3 .road-badge { background: var(--d3-main); }
-    .d4 .road-badge { background: var(--d4-main); }
-
-    .road-date {
-      font-size: 13px;
-      font-weight: 800;
-      color: #0f172a;
-    }
-
-    .road-desc {
+    .memo-note {
       font-size: 12px;
-      color: var(--text-sub);
-      line-height: 1.4;
-      margin-top: 2px;
-    }
-
-    /* Golden Rules Box */
-    .rules-box {
-      background: var(--danger-soft);
-      border: 1px solid var(--danger-border);
-      border-radius: 14px;
-      padding: 14px 18px;
-      margin-bottom: 18px;
-    }
-
-    .rules-title {
-      font-size: 14.5px;
-      font-weight: 800;
-      color: var(--danger-main);
-      margin: 0 0 6px;
-    }
-
-    .rules-list {
-      margin: 0;
-      padding-left: 20px;
-      font-size: 13.5px;
-      color: #7f1d1d;
-    }
-
-    /* Safe Non-Secret Memo Box */
-    .memo-card {
-      background: #ffffff;
-      border: 1px solid var(--border-soft);
-      border-radius: 14px;
-      padding: 14px 18px;
-      margin-bottom: 20px;
-    }
-
-    .memo-header {
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--text-sub);
-      margin-bottom: 10px;
+      color: var(--ink-muted);
     }
 
     .memo-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      grid-template-columns: repeat(3, 1fr);
       gap: 10px;
     }
 
@@ -506,335 +383,643 @@
       display: block;
       font-size: 12px;
       font-weight: 700;
-      color: var(--text-muted);
+      color: var(--ink-sub);
       margin-bottom: 4px;
     }
 
     .memo-field input {
       width: 100%;
-      padding: 7px 10px;
-      border: 1px solid #d0d5dd;
-      border-radius: 8px;
-      font-size: 13px;
-      color: var(--text-main);
-      background: #f9fafb;
+      padding: 9px 10px;
+      border-radius: 10px;
+      border: 1px solid #d5cec2;
+      background: #fffefb;
+      color: var(--ink);
+      font-size: 13.5px;
+      font-family: inherit;
     }
 
-    /* Day Sections */
-    .day-section {
-      background: #ffffff;
-      border: 1px solid var(--border-soft);
-      border-radius: 16px;
-      overflow: hidden;
-      margin-bottom: 24px;
-      box-shadow: 0 4px 14px rgba(16, 24, 40, 0.04);
+    .memo-field input:focus {
+      outline: 2px solid var(--s1);
+      border-color: var(--s1);
     }
 
-    .day-header {
-      padding: 16px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .day-1 .day-header { background: var(--d1-soft); border-bottom: 2px solid var(--d1-mid); }
-    .day-2 .day-header { background: var(--d2-soft); border-bottom: 2px solid var(--d2-mid); }
-    .day-3 .day-header { background: var(--d3-soft); border-bottom: 2px solid var(--d3-mid); }
-    .day-4 .day-header { background: var(--d4-soft); border-bottom: 2px solid var(--d4-mid); }
-
-    .day-title-wrap {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .day-pill {
-      color: #ffffff;
-      font-weight: 800;
-      font-size: 13px;
-      padding: 4px 12px;
-      border-radius: 999px;
-    }
-
-    .day-1 .day-pill { background: var(--d1-main); }
-    .day-2 .day-pill { background: var(--d2-main); }
-    .day-3 .day-pill { background: var(--d3-main); }
-    .day-4 .day-pill { background: var(--d4-main); }
-
-    .day-heading {
-      margin: 0;
-      font-size: 18px;
-      font-weight: 800;
-      color: #0f172a;
-    }
-
-    .time-badge {
-      background: #ffffff;
-      border: 1px solid rgba(0, 0, 0, 0.1);
-      padding: 4px 10px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--text-sub);
-    }
-
-    .day-body {
-      padding: 18px 20px 22px;
-    }
-
-    .step-group-title {
-      font-size: 15px;
-      font-weight: 800;
-      margin: 18px 0 10px;
-      padding-bottom: 6px;
-      border-bottom: 1px solid var(--border-soft);
-      color: #0f172a;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .step-group-title:first-child {
-      margin-top: 0;
-    }
-
-    .step-num {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 12px;
-      font-weight: 800;
-      padding: 2px 8px;
-      border-radius: 6px;
-    }
-
-    .day-1 .step-num { background: var(--d1-soft); color: var(--d1-main); }
-    .day-2 .step-num { background: var(--d2-soft); color: var(--d2-main); }
-    .day-3 .step-num { background: var(--d3-soft); color: var(--d3-main); }
-    .day-4 .step-num { background: var(--d4-soft); color: var(--d4-main); }
-
-    /* Interactive Check Items */
-    .check-list {
+    /* ===== Step Sections ===== */
+    .step-section {
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 14px;
     }
 
-    .check-item {
+    .step-section.hidden-step {
+      display: none;
+    }
+
+    .step-banner {
+      border-radius: 18px;
+      padding: 18px 20px;
+      color: #ffffff;
+      box-shadow: var(--shadow-md);
+    }
+
+    .step-banner.s1 { background: linear-gradient(135deg, #0369a1, #0284c7); }
+    .step-banner.s2 { background: linear-gradient(135deg, #047857, #059669); }
+    .step-banner.s3 { background: linear-gradient(135deg, #c2410c, #ea580c); }
+
+    .step-kicker {
+      font-size: 12px;
+      font-weight: 800;
+      opacity: 0.92;
+      margin-bottom: 4px;
+    }
+
+    .step-banner h2 {
+      margin: 0 0 6px;
+      font-size: clamp(19px, 3.6vw, 24px);
+      line-height: 1.3;
+    }
+
+    .step-banner p {
+      margin: 0;
+      font-size: 13.5px;
+      opacity: 0.95;
+    }
+
+    /* ===== Checklist Cards ===== */
+    .task-card {
+      background: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .task-card.is-done {
+      background: var(--done-bg);
+      border-color: var(--done-line);
+    }
+
+    .task-head {
       display: flex;
       align-items: flex-start;
       gap: 12px;
-      padding: 12px 14px;
-      border: 1px solid var(--border-soft);
-      border-radius: 12px;
-      background: #fcfcfd;
+    }
+
+    .task-check {
+      appearance: none;
+      -webkit-appearance: none;
+      flex: 0 0 28px;
+      width: 28px;
+      height: 28px;
+      margin-top: 2px;
+      border-radius: 8px;
+      border: 2px solid #9aa5b1;
+      background: #ffffff;
       cursor: pointer;
-      transition: background 0.15s ease, border-color 0.15s ease;
+      display: grid;
+      place-items: center;
+      transition: all 0.15s ease;
     }
 
-    .check-item.starter-highlight {
-      border: 2px solid #2563eb;
-      background: #eff6ff;
+    .task-check:checked {
+      background: #16a34a;
+      border-color: #16a34a;
     }
 
-    .check-item:hover {
-      background: #f5f7fa;
-      border-color: #d0d5dd;
+    .task-check:checked::after {
+      content: "✓";
+      color: #ffffff;
+      font-weight: 900;
+      font-size: 17px;
+      line-height: 1;
     }
 
-    .check-item.done {
-      background: var(--done-soft);
-      border-color: var(--done-border);
-    }
-
-    .check-item input[type="checkbox"] {
-      width: 21px;
-      height: 21px;
-      margin-top: 3px;
-      accent-color: #16a34a;
-      flex-shrink: 0;
-      cursor: pointer;
-    }
-
-    .check-content {
+    .task-title-area {
       flex: 1;
       min-width: 0;
     }
 
-    .check-main-row {
+    .task-meta {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
       flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
       margin-bottom: 4px;
+      font-size: 12px;
+      font-weight: 800;
     }
 
-    .check-main {
-      font-weight: 800;
-      font-size: 15px;
-      color: #101828;
+    .tag-time {
+      color: var(--ink-muted);
+      background: var(--bg-soft);
+      padding: 2px 8px;
+      border-radius: 999px;
     }
 
-    .reward-tag {
-      font-size: 11.5px;
-      font-weight: 800;
-      color: #166534;
-      background: #dcfce7;
+    .tag-must {
+      color: #b91c1c;
+      background: var(--red-soft);
+      border: 1px solid var(--red-line);
       padding: 1px 8px;
       border-radius: 999px;
-      white-space: nowrap;
     }
 
-    .check-item.done .check-main {
-      color: #15803d;
+    .tag-yen {
+      color: #166534;
+      background: #dcfce7;
+      padding: 2px 8px;
+      border-radius: 999px;
     }
 
-    .check-detail {
+    .task-title {
+      margin: 0;
+      font-size: 17px;
+      line-height: 1.4;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .task-body {
+      margin-top: 12px;
+      padding-left: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .task-desc {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-sub);
+    }
+
+    /* ===== Callout Boxes ===== */
+    .alert-box {
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
       font-size: 13.5px;
-      color: var(--text-sub);
       line-height: 1.65;
     }
 
-    .ui-btn {
-      display: inline-block;
-      background: #e0e7ff;
-      color: #1e3a8a;
-      font-weight: 700;
-      font-size: 12.5px;
-      padding: 1px 8px;
-      border-radius: 6px;
-      border: 1px solid #c7d2fe;
-      margin: 0 2px;
-    }
-
-    .ui-price {
-      display: inline-block;
-      background: #dcfce7;
-      color: #166534;
-      font-weight: 800;
-      font-size: 13px;
-      padding: 1px 8px;
-      border-radius: 6px;
-      border: 1px solid #bbf7d0;
-    }
-
-    .ui-ng {
-      display: inline-block;
-      background: #fee2e2;
-      color: #991b1b;
-      font-weight: 800;
-      font-size: 12.5px;
-      padding: 1px 8px;
-      border-radius: 6px;
-      border: 1px solid #fecaca;
-    }
-
-    .ext-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      background: #1d4ed8;
-      color: #ffffff;
-      text-decoration: none;
-      font-weight: 800;
-      font-size: 13.5px;
-      padding: 7px 14px;
-      border-radius: 8px;
-      margin-top: 8px;
-    }
-
-    .ext-link:hover {
-      background: #1e40af;
-    }
-
-    .callout {
-      border-radius: 12px;
-      padding: 12px 15px;
-      margin: 12px 0;
-      font-size: 13.5px;
-      line-height: 1.6;
-    }
-
-    .callout-danger {
-      background: var(--danger-soft);
-      border: 1px solid var(--danger-border);
+    .alert-box.danger {
+      background: var(--red-soft);
+      border: 1.5px solid var(--red-line);
       color: #7f1d1d;
     }
 
-    .callout-warn {
-      background: var(--warn-soft);
-      border: 1px solid var(--warn-border);
-      color: #78350f;
+    .alert-box.warn {
+      background: var(--gold-soft);
+      border: 1.5px solid var(--gold-line);
+      color: #713f12;
     }
 
-    .callout-tip {
-      background: var(--tip-soft);
-      border: 1px solid var(--tip-border);
+    .alert-box.info {
+      background: var(--s1-soft);
+      border: 1.5px solid var(--s1-line);
       color: #0c4a6e;
     }
 
-    .day1-finish-banner {
-      margin-top: 16px;
-      background: #ecfdf5;
-      border: 2px solid #10b981;
-      border-radius: 14px;
-      padding: 14px 16px;
-      color: #065f46;
-      font-weight: 700;
-      font-size: 14px;
-      display: none;
-    }
-
-    .day1-finish-banner.show {
-      display: block;
-    }
-
-    .next-days-prompt {
-      text-align: center;
-      margin: 12px 0 24px;
-    }
-
-    .show-all-btn {
-      appearance: none;
-      border: 1px solid #cbd5e1;
-      background: #ffffff;
-      color: #334155;
-      font-size: 13.5px;
-      font-weight: 700;
-      padding: 10px 18px;
-      border-radius: 999px;
-      cursor: pointer;
-    }
-
-    .show-all-btn:hover {
+    .alert-box.backup {
       background: #f8fafc;
+      border: 1.5px dashed #64748b;
+      color: #1e293b;
     }
 
-    .hidden-day {
-      display: none;
+    /* ===== CTA Link Buttons ===== */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
     }
 
+    .cta-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 11px 16px;
+      border-radius: 12px;
+      font-size: 13.5px;
+      font-weight: 800;
+      text-decoration: none;
+      line-height: 1.3;
+      transition: transform 0.12s ease, opacity 0.15s ease;
+    }
+
+    .cta-link:hover {
+      transform: translateY(-1px);
+      opacity: 0.94;
+    }
+
+    .cta-link.primary {
+      background: var(--s1);
+      color: #ffffff;
+    }
+
+    .cta-link.green {
+      background: var(--s2);
+      color: #ffffff;
+    }
+
+    .cta-link.orange {
+      background: var(--s3);
+      color: #ffffff;
+    }
+
+    .cta-link.outline {
+      background: #ffffff;
+      color: var(--ink);
+      border: 1.5px solid #cbd5e1;
+    }
+
+    /* ===== Phone Mockup (Red Circle Guide) ===== */
+    .mock-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .mock-strip.cols-2 {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .phone-mock {
+      background: #f8fafc;
+      border: 2px solid #cbd5e1;
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .phone-bar {
+      background: #1e293b;
+      color: #f8fafc;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 5px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .phone-screen {
+      padding: 10px;
+      font-size: 12px;
+      line-height: 1.45;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      flex: 1;
+    }
+
+    .ui-title {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #334155;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 4px;
+    }
+
+    .ui-btn {
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 9px;
+      padding: 7px 8px;
+      font-weight: 700;
+      font-size: 11.8px;
+      color: #334155;
+      text-align: center;
+    }
+
+    .ui-btn.muted {
+      color: #94a3b8;
+      background: #f1f5f9;
+      border-color: #e2e8f0;
+    }
+
+    .ui-btn.ng {
+      color: #991b1b;
+      background: #fee2e2;
+      border: 1.5px dashed #ef4444;
+      text-decoration: line-through;
+    }
+
+    .ui-hit {
+      position: relative;
+      background: #fff1f2;
+      border: 3px solid var(--red);
+      border-radius: 10px;
+      padding: 8px 9px;
+      font-weight: 900;
+      font-size: 12px;
+      color: #7f1d1d;
+      text-align: center;
+      box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.14);
+    }
+
+    .hit-badge {
+      position: absolute;
+      top: -11px;
+      left: -8px;
+      background: var(--red);
+      color: #ffffff;
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 900;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 2px 6px rgba(220, 38, 38, 0.4);
+    }
+
+    .mock-cap {
+      background: #ffffff;
+      border-top: 1px solid #e2e8f0;
+      padding: 8px 10px;
+      font-size: 12px;
+      color: var(--ink-sub);
+      font-weight: 700;
+    }
+
+    /* ===== Real Image Callout ===== */
+    .split-guide {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+
+    .real-shot {
+      margin: 0;
+      background: #f8fafc;
+      border: 2px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .real-shot img {
+      display: block;
+      width: 100%;
+    }
+
+    .real-shot figcaption {
+      padding: 7px 10px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      background: #ffffff;
+      border-top: 1px solid var(--line);
+    }
+
+    .numbered-list {
+      margin: 0;
+      padding-left: 20px;
+      font-size: 13.8px;
+      color: var(--ink-sub);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .numbered-list strong {
+      color: var(--ink);
+    }
+
+    /* ===== Device Comparison Cards (Step 2) ===== */
+    .devices-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .device-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--line);
+      border-radius: 18px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: var(--shadow);
+    }
+
+    .device-card.featured {
+      border-color: var(--s2);
+      border-width: 2.5px;
+      background: #fbfffd;
+    }
+
+    .device-badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .device-badge.crown {
+      background: #dcfce7;
+      color: #166534;
+    }
+
+    .device-badge.value {
+      background: var(--s1-soft);
+      color: var(--s1);
+    }
+
+    .device-badge.light {
+      background: var(--s3-soft);
+      color: var(--s3);
+    }
+
+    .device-img-box {
+      background: #f9fafb;
+      border-radius: 12px;
+      padding: 10px;
+      display: grid;
+      place-items: center;
+      height: 170px;
+      border: 1px solid #eef0f3;
+    }
+
+    .device-img-box img {
+      max-height: 150px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .device-name {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 800;
+      line-height: 1.35;
+    }
+
+    .device-price {
+      font-size: 13px;
+      color: var(--ink-sub);
+      background: var(--bg-soft);
+      padding: 8px 10px;
+      border-radius: 10px;
+      line-height: 1.5;
+    }
+
+    .device-price strong {
+      color: var(--ink);
+      font-size: 15px;
+    }
+
+    .device-points {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 13px;
+      color: var(--ink-sub);
+      flex: 1;
+    }
+
+    .device-links {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .device-links a {
+      display: block;
+      text-align: center;
+      padding: 8px 10px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .device-links a.main {
+      background: var(--s2);
+      color: #ffffff;
+    }
+
+    .device-links a.sub {
+      background: var(--bg-soft);
+      color: var(--ink);
+      border: 1px solid var(--line);
+    }
+
+    /* ===== Playbook Promo ===== */
+    .playbook-card {
+      background: #17202a;
+      color: #f8fafc;
+      border-radius: 18px;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .playbook-card h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      color: #fef08a;
+    }
+
+    .playbook-card p {
+      margin: 0;
+      font-size: 13px;
+      color: #e2e8f0;
+    }
+
+    .playbook-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .playbook-actions a {
+      padding: 10px 15px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .pb-web {
+      background: #fef08a;
+      color: #17202a;
+    }
+
+    .pb-pdf {
+      background: #334155;
+      color: #ffffff;
+      border: 1px solid #64748b;
+    }
+
+    .footer-note {
+      text-align: center;
+      font-size: 12px;
+      color: var(--ink-muted);
+      padding-top: 8px;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 780px) {
+      .reasons-grid,
+      .devices-grid,
+      .mock-strip,
+      .mock-strip.cols-2,
+      .memo-grid,
+      .split-guide {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-art-cap {
+        font-size: 11px;
+        gap: 4px;
+        padding: 8px 6px;
+      }
+
+      .task-body {
+        padding-left: 0;
+      }
+
+      .hero {
+        padding: 18px 14px;
+      }
+
+      .task-card {
+        padding: 15px 14px;
+      }
+    }
+
+    /* ===== Print / A4 PDF ===== */
     @media print {
       body {
         background: #ffffff;
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
+        font-size: 12px;
       }
-      .sticky-bar, .next-days-prompt {
+
+      .topbar,
+      .tabs,
+      .quick-links,
+      .memo-box {
         display: none !important;
       }
-      .hidden-day {
-        display: block !important;
+
+      .step-section.hidden-step {
+        display: flex !important;
       }
-      .day-section {
-        break-inside: avoid;
+
+      .task-card,
+      .device-card,
+      .hero {
         box-shadow: none;
+        break-inside: avoid;
       }
-      .container {
+
+      .wrap {
         max-width: 100%;
         padding: 0;
       }
@@ -843,655 +1028,757 @@
 </head>
 <body>
 
-  <!-- 上部固定プログレス＆リアルタイム節約獲得バー -->
-  <header class="sticky-bar">
-    <div class="sticky-inner">
-      <div class="progress-row">
-        <div class="progress-label">
-          <span>🔥 今日のゴール（1日目）</span>
-          <span id="progress-badge" class="progress-count">準備完了 15%</span>
-          <span id="savings-badge" class="savings-pill">💰 確定節約ロック：¥15,000 / ¥170,000</span>
+  <!-- ===== Sticky Progress Header ===== -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-row">
+        <div class="prog-wrap">
+          <span class="prog-label" id="prog-text">進み具合 0 / 13</span>
+          <div class="prog-track" aria-label="進捗バー">
+            <div class="prog-fill" id="prog-fill"></div>
+          </div>
         </div>
-        <div class="progress-track" aria-label="進捗バー">
-          <div id="progress-fill" class="progress-fill"></div>
-        </div>
-        <div class="top-actions">
-          <a href="./Pixel11_Master_Book.pdf" target="_blank" rel="noopener" class="util-btn" style="background:#0f172a; color:#fbbf24; border-color:#0f172a; text-decoration:none;">📖 Pixel 11 進化図鑑PDF</a>
-          <button type="button" id="btn-print" class="util-btn" onclick="printAll()">🖨️ 全日程を印刷/PDF</button>
-          <button type="button" id="btn-reset" class="util-btn" onclick="resetChecks()">リセット</button>
-        </div>
+        <span class="savings-pill" id="savings-pill">💰 防衛・還元ロック：¥0 / 約¥190,000</span>
       </div>
-
-      <nav class="filter-tabs" aria-label="日程切り替え">
-        <button type="button" class="tab-btn active" data-day="1" onclick="filterDay('1')">🔥 今やる：1日目・注文だけ（8項目）</button>
-        <button type="button" class="tab-btn" data-day="2" onclick="filterDay('2')">② 週末到着日（6項目）</button>
-        <button type="button" class="tab-btn" data-day="3" onclick="filterDay('3')">③ 12/1〜 返却申込（2項目）</button>
-        <button type="button" class="tab-btn" data-day="4" onclick="filterDay('4')">④ 初期化＆投函（6項目）</button>
-        <button type="button" class="tab-btn" data-day="all" onclick="filterDay('all')">全日程を一覧表示</button>
-      </nav>
+      <div class="quick-links">
+        <a class="mini-btn" href="./pixel11-master-book.html">📖 Pixel 11 実践プレイブック（Web 12P）</a>
+        <a class="mini-btn" href="./Pixel11_Master_Book.pdf">📥 プレイブック A4 PDF</a>
+        <button class="mini-btn" type="button" onclick="printAll()">🖨️ この教科書を印刷/PDF保存</button>
+        <button class="mini-btn" type="button" onclick="resetChecks()">↺ チェックを消す</button>
+      </div>
     </div>
   </header>
 
-  <main class="container">
+  <main class="wrap">
 
-    <!-- 行動着火コックピット（損失回避 × 時給換算 × 60秒着火スイッチ） -->
-    <section class="ignition-card" aria-label="行動着火スイッチ">
-      <div class="deadline-banner">
-        <div class="deadline-left">
-          ⏰ <strong>12月分のソフトバンク代（約6,000円）のムダ払いを防ぐ注文リミット（11/25 23:59）まで：</strong>
-        </div>
-        <div id="deadline-clock" class="deadline-clock">計算中...</div>
-      </div>
+    <!-- ===== Hero Intro ===== -->
+    <section class="hero">
+      <span class="hero-eyebrow">2026年12月26日 最新版・個人専用教科書（検索非公開）</span>
+      <h1>小学生でもわかる！<br />スマホ買い替え「3ステップ逆転プラン」</h1>
+      <p class="hero-lead">
+        分割ローンの審査に落ちても、もう12月26日でも大丈夫！<br />
+        <strong>「赤い丸 ① → ② → ③」</strong>の順番になぞるだけで、<strong>審査ゼロ・年末のお店待ち時間ゼロ・お正月にゆっくり引っ越し</strong>で完了します。
+      </p>
 
-      <div class="psych-grid">
-        <div class="psych-box">
-          <div class="psych-kicker">💎 25分間の時給換算</div>
-          <div class="psych-big">時給 408,000円 相当</div>
-          <div class="psych-sub">25分の作業で世帯トータル約17万円が確実に手元に残ります</div>
+      <figure class="hero-art">
+        <img src="./assets/reverse-plan-hero.jpg" alt="3ステップ逆転プランのイラスト：1 今のスマホでeSIM、2 新しいスマホを一括購入、3 古いスマホを赤い郵便ポストへ投函" />
+        <div class="hero-art-cap">
+          <div class="c1">① 今のPixel 9のまま<br />eSIMに変更＋返却ボタン</div>
+          <div class="c2">② 新しいSIMフリー機を<br />一括で買う（審査ゼロ）</div>
+          <div class="c3">③ 1月上旬にコピーして<br />古いPixel 9をポストへ</div>
         </div>
-        <div class="psych-box">
-          <div class="psych-kicker">⚠️ 先延ばしコスト（損失回避）</div>
-          <div class="psych-big">1日遅れ＝約6,000円消失</div>
-          <div class="psych-sub">配送4日のため明日を逃すと11月末開通に間に合いません（MNP4.3万円割引も予告なし終了あり）</div>
-        </div>
-        <div class="psych-box">
-          <div class="psych-kicker">🧠 脳の負担ゼロ設計</div>
-          <div class="psych-big">今日は「8タップ」で終了！</div>
-          <div class="psych-sub">2日目以降はスマホが届く週末まで完全に忘れてOK（今は非表示にしてあります）</div>
-        </div>
-      </div>
+      </figure>
 
-      <div class="starter-strip">
-        <div class="starter-text">
-          <h1 class="starter-title">🚀 迷ったら「最初の60秒」だけ今すぐやってください！</h1>
-          <p class="starter-desc">
-            「全部やろう」と思わなくて大丈夫です。まずは<strong>お財布からマイナンバーカードとクレカの2枚を出して机に置くだけ</strong>で脳のエンジンの8割がかかります。
-          </p>
+      <div class="reasons-grid">
+        <div class="reason-item">
+          <div class="reason-num">理由 1</div>
+          <h3 class="reason-title">ローン審査ゼロ！</h3>
+          <p class="reason-text">いま持っているPixel 9のまま<strong>「回線だけ（eSIM）」</strong>を先に変えるから、10万円超の厳しい分割審査が一切ありません。</p>
         </div>
-        <div class="starter-actions">
-          <button type="button" id="ignite-btn" class="ignite-btn" onclick="startFocusSprint()">⏱️ 20分集中タイマーを回して①から始める！</button>
-          <div id="timer-display" class="timer-display">20:00</div>
+        <div class="reason-item">
+          <div class="reason-num">理由 2</div>
+          <h3 class="reason-title">大晦日に焦らなくていい！</h3>
+          <p class="reason-text">12月31日までにスマホで<strong>「返却箱を送ってねボタン」</strong>さえ押せば、古いPixel 9をポストに入れるのは<strong>来年1月10日ごろ</strong>でOK！</p>
         </div>
-      </div>
-
-      <div class="relief-note">
-        ✨ <strong>実はもう「プラン調査・比較・手順整理（全体の15%）」はすでに完了しています！</strong> あとは下の①から順番になぞるだけです。
-      </div>
-    </section>
-
-    <!-- NEW: Pixel 11 迷わず使える赤丸①②③実践プレイブック（全12ページ・A4カラーPDF＆Web図鑑） -->
-    <section class="hero-box" style="background:linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color:#ffffff; border:2px solid #38bdf8;">
-      <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px;">
-        <div style="flex:1; min-width:250px;">
-          <div style="display:inline-block; background:#ef4444; color:#ffffff; font-size:11px; font-weight:900; padding:2px 9px; border-radius:999px; margin-bottom:6px;">🔴 抜本刷新 v4・1ページ1ミッション迷わないプレイブック（全12ページ）</div>
-          <h2 style="margin:0 0 4px; font-size:17.5px; font-weight:900; color:#ffffff;">📖 Pixel 11「赤丸①②③」なぞるだけ実践プレイブック</h2>
-          <p style="margin:0; font-size:13px; color:#cbd5e1; line-height:1.5;">
-            全ミッションに<strong>実画面の赤丸タップガイド（①➔②➔③）＆そのまま唱えるセリフ</strong>付き！<br />
-            【第1章】仕事で無双（M01〜04）×【第2章】自動売買の夢・2階建てステルス要塞（M05〜07）×【第3章】家族＆プライベート充実（M08〜10）＋開封5分スイッチを収録！
-          </p>
-        </div>
-        <div style="display:flex; gap:8px; flex-wrap:wrap;">
-          <a href="./Pixel11_Master_Book.pdf" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:6px; background:#38bdf8; color:#0f172a; text-decoration:none; font-weight:900; font-size:13.5px; padding:10px 16px; border-radius:10px; box-shadow:0 4px 12px rgba(0,0,0,0.25);">📥 A4カラーPDFを開く（全12P）</a>
-          <a href="./pixel11-master-book.html" style="display:inline-flex; align-items:center; gap:6px; background:rgba(255,255,255,0.14); color:#ffffff; border:1px solid rgba(255,255,255,0.3); text-decoration:none; font-weight:800; font-size:13px; padding:10px 14px; border-radius:10px;">📱 スマホ最適化Web版で読む</a>
+        <div class="reason-item">
+          <div class="reason-num">理由 3</div>
+          <h3 class="reason-title">2年後の返却地獄から卒業！</h3>
+          <p class="reason-text">新しいスマホはSIMフリー本体を一括で買うから、ずっと自分のもの。次回から期限に追われません。</p>
         </div>
       </div>
     </section>
 
-    <!-- 全体4日間の現在地ミニマップ -->
-    <section class="hero-box">
-      <div class="hero-top-row">
-        <h2 class="hero-title">🗺️ 全体の現在地マップ（タップで切り替え可能）</h2>
-      </div>
-      <div class="roadmap">
-        <div class="road-step d1" onclick="filterDay('1')">
-          <span class="road-badge">👉 今ここ！</span>
-          <div class="road-date">11/24(火)〜25(水)</div>
-          <div class="road-desc"><strong>注文だけ済ませる</strong><br />（約20〜25分）</div>
-        </div>
-        <div class="road-step d2" onclick="filterDay('2')">
-          <span class="road-badge">週末まで忘れる</span>
-          <div class="road-date">11/28〜30頃（到着日）</div>
-          <div class="road-desc">おサイフ預入・開通・コピー</div>
-        </div>
-        <div class="road-step d3" onclick="filterDay('3')">
-          <span class="road-badge">来週以降</span>
-          <div class="road-date">12/1(火)以降</div>
-          <div class="road-desc">WebからPixel 9返却申込</div>
-        </div>
-        <div class="road-step d4" onclick="filterDay('4')">
-          <span class="road-badge">12月中旬</span>
-          <div class="road-date">キット受取後</div>
-          <div class="road-desc">初期化3チェック・投函</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 控えメモ欄 -->
-    <section class="memo-card">
-      <div class="memo-header">
-        📝 <strong>手続きナンバー控えメモ</strong>（※この端末内だけに自動保存され外部送信されません／パスワード類は紙にメモしてください）
+    <!-- ===== Local Memo (Browser Only) ===== -->
+    <section class="memo-box" aria-label="手続き控えメモ">
+      <div class="memo-head">
+        <h2>📝 自分のメモ欄（このスマホの中だけに保存・外には送られません）</h2>
+        <span class="memo-note">※パスワードや暗証番号だけは、ここではなく紙に書いてください</span>
       </div>
       <div class="memo-grid">
         <div class="memo-field">
-          <label for="memo-cutoff">① SoftBank締め日（確認結果）</label>
-          <input id="memo-cutoff" type="text" placeholder="例：末日締め（11/1〜11/30）" oninput="saveMemos()" />
+          <label for="memo-cutoff">① SoftBankの締め日</label>
+          <input id="memo-cutoff" type="text" placeholder="例：末日締め（12/1〜12/31）" oninput="saveMemos()" />
         </div>
         <div class="memo-field">
-          <label for="memo-order">② ahamo受付番号（13桁）</label>
-          <input id="memo-order" type="text" placeholder="⑧の注文完了後に入力" oninput="saveMemos()" />
+          <label for="memo-order">② eSIM申込の受付番号</label>
+          <input id="memo-order" type="text" placeholder="例：メールに届いた番号" oninput="saveMemos()" />
         </div>
         <div class="memo-field">
-          <label for="memo-track">③ 返却キット追跡番号（12月用）</label>
-          <input id="memo-track" type="text" placeholder="12月のポスト投函時に入力" oninput="saveMemos()" />
+          <label for="memo-track">③ 返却キットの追跡番号</label>
+          <input id="memo-track" type="text" placeholder="例：1月の投函時の控え番号" oninput="saveMemos()" />
         </div>
       </div>
     </section>
 
-    <!-- ==================== DAY 1 ==================== -->
-    <section id="section-day-1" class="day-section day-1" data-section="1">
-      <div class="day-header">
-        <div class="day-title-wrap">
-          <span class="day-pill">🔥 今日やるのはこの枠だけ！</span>
-          <h2 class="day-heading">1日目：事前チェック ＆ ahamo注文（全8チェック）</h2>
-        </div>
-        <span class="time-badge">⏱️ 実質 20〜25分</span>
+    <!-- ===== Filter Tabs ===== -->
+    <nav class="tabs" aria-label="ステップ切り替え">
+      <button class="tab-btn active" type="button" data-tab="all" onclick="filterStep('all')">すべて表示</button>
+      <button class="tab-btn" type="button" data-tab="1" onclick="filterStep('1')">STEP 1：年内にやること（12/27〜31）</button>
+      <button class="tab-btn" type="button" data-tab="2" onclick="filterStep('2')">STEP 2：新スマホを一括で買う</button>
+      <button class="tab-btn" type="button" data-tab="3" onclick="filterStep('3')">STEP 3：1月上旬にお引っ越し＆投函</button>
+    </nav>
+
+    <!-- ================================================================ -->
+    <!-- STEP 1                                                           -->
+    <!-- ================================================================ -->
+    <section class="step-section" id="step-1" data-step-section="1">
+      <div class="step-banner s1">
+        <div class="step-kicker">STEP 1 ｜ 12月27日〜29日ごろ・自宅で約20分（朝9:00〜夜20:00）</div>
+        <h2>今のPixel 9のまま「eSIM乗り換え」＋「返却ボタン」だけ押す</h2>
+        <p>まだ新しいスマホは買いません！お店にも行きません！おうちのWi-Fiに繋いで、上から①→⑥までチェックを入れるだけです。</p>
       </div>
 
-      <div class="day-body">
-        <div class="callout callout-danger">
-          🛑 <strong>ソフトバンクへの事前連絡・解約・MNP予約番号の取得は「一切不要」です！</strong> そのまま①からスタートしてください。
+      <!-- Check 1 -->
+      <article class="task-card" data-card="c1">
+        <div class="task-head">
+          <input class="task-check" type="checkbox" id="c1" data-step="c1" data-yen="5000" onchange="toggleStep(this)" />
+          <div class="task-title-area">
+            <div class="task-meta">
+              <span class="tag-time">約1分</span>
+              <span class="tag-yen">準備クリア</span>
+            </div>
+            <h3 class="task-title">① 机の上に「マイナンバーカード」と「クレジットカード」を置く</h3>
+          </div>
         </div>
-
-        <h3 class="step-group-title"><span class="step-num">STEP 1</span> 60秒着火アクション（まずこれだけ！）</h3>
-        <div class="check-list">
-          <label id="first-step-card" class="check-item starter-highlight">
-            <input type="checkbox" data-step="d1-1" data-yen="10000" onchange="toggleStep(this)" />
-            <div class="check-content">
-              <div class="check-main-row">
-                <span class="check-main">① 財布から「マイナンバーカード」と「クレジットカード」を出して机に置く</span>
-                <span class="reward-tag">🎯 60秒で完了！ +¥10,000前進</span>
-              </div>
-              <div class="check-detail">
-                マイナンバーカードは役所で作った時の<strong>「数字4桁」</strong>と<strong>「英大文字＋数字 6〜16桁（署名用電子証明書）」</strong>の暗証番号を使います（控えの紙があれば一緒に置きます）。連絡メールは普段の <code>@gmail.com</code> を使います。
-              </div>
-            </div>
-          </label>
+        <div class="task-body">
+          <p class="task-desc">
+            お財布からこの2枚と、もしあればマイナンバーカードを作ったときの<strong>暗証番号の紙</strong>を机に出します。<br />
+            使うのは「<strong>数字4桁</strong>」と「<strong>英大文字＋数字 6〜16桁（署名用電子証明書）</strong>」の2つです。
+          </p>
         </div>
+      </article>
 
-        <h3 class="step-group-title"><span class="step-num">STEP 2</span> 今のPixel 9で「My SoftBankアプリ」を3分だけ見る</h3>
-        <div class="check-list">
-          <label class="check-item">
-            <input type="checkbox" data-step="d1-2" data-yen="6000" onchange="toggleStep(this)" />
-            <div class="check-content">
-              <div class="check-main-row">
-                <span class="check-main">② 請求締め日が「末日締め（11/1〜11/30）」か10秒で確認する</span>
-                <span class="reward-tag">💰 来月分¥6,000防衛</span>
-              </div>
-              <div class="check-detail">
-                My SoftBankアプリの <span class="ui-btn">料金・支払い管理</span> を開きます。<code>11月1日〜11月30日</code> と書いてあれば末日締め確定です！（※もし20日締めなら12月中旬までゆっくりでOK）
-              </div>
+      <!-- Check 2 -->
+      <article class="task-card" data-card="c2">
+        <div class="task-head">
+          <input class="task-check" type="checkbox" id="c2" data-step="c2" data-yen="6000" onchange="toggleStep(this)" />
+          <div class="task-title-area">
+            <div class="task-meta">
+              <span class="tag-time">約3分</span>
+              <span class="tag-yen">来月約6,000円防衛</span>
             </div>
-          </label>
-
-          <label class="check-item">
-            <input type="checkbox" data-step="d1-3" data-yen="10000" onchange="toggleStep(this)" />
-            <div class="check-content">
-              <div class="check-main-row">
-                <span class="check-main">③ 「SoftBank ID（英数字）」と「パスワード」を紙にメモする</span>
-                <span class="reward-tag">🔑 詰まり防止 +¥10,000</span>
-              </div>
-              <div class="check-detail">
-                右上の <span class="ui-btn">メニュー</span> → <span class="ui-btn">アカウント設定</span> で英数字のSoftBank IDを確認。パスワードが曖昧なら今この場で再設定しておきます（直後のワンストップ認証と、12/1以降の返却申込で使います）。
-              </div>
-            </div>
-          </label>
-
-          <label class="check-item">
-            <input type="checkbox" data-step="d1-4" data-yen="14000" onchange="toggleStep(this)" />
-            <div class="check-content">
-              <div class="check-main-row">
-                <span class="check-main">④ ご家族のスマホに「おうち割 光セット（-1,100円）」が付いているか確認する</span>
-                <span class="reward-tag">🏠 光名義変更不要 +¥14,000</span>
-              </div>
-              <div class="check-detail">
-                ご家族のMy SoftBank割引欄に <span class="ui-btn">おうち割 光セット</span> があれば<strong>SoftBank光の名義変更は何もしなくてOK</strong>！（※もしご家族側に未登録だった場合だけ、乗り換え前にご家族のMy SoftBankからおうち割を紐付けておきます）
-              </div>
-            </div>
-          </label>
+            <h3 class="task-title">② My SoftBankアプリで「締め日」と「SoftBank ID」を確認する</h3>
+          </div>
         </div>
-
-        <h3 class="step-group-title"><span class="step-num">STEP 3</span> ahamo公式から「Pixel 11（256GB）」を注文する（15分）</h3>
-        <div class="check-list">
-          <label class="check-item">
-            <input type="checkbox" data-step="d1-5" data-yen="43879" onchange="toggleStep(this)" />
-            <div class="check-content">
-              <div class="check-main-row">
-                <span class="check-main">⑤ 下の青いボタンを押し、「他社からの乗り換え」＋「いつでもカエドキ（22,033円）」を選ぶ</span>
-                <span class="reward-tag">🔥 MNP割 ¥43,879獲得！</span>
+        <div class="task-body">
+          <p class="task-desc">
+            今のPixel 9の「My SoftBankアプリ」を開き、下の赤い丸①→②をチェックします。
+            （※ご家族のスマホに「おうち割 光セット」が付いていれば、おうちのSoftBank光はそのままでOKです）
+          </p>
+          <div class="mock-strip cols-2">
+            <div class="phone-mock">
+              <div class="phone-bar"><span>My SoftBank</span><span>Wi-Fi</span></div>
+              <div class="phone-screen">
+                <div class="ui-title">請求の確認</div>
+                <div class="ui-hit"><span class="hit-badge">1</span>料金・支払い管理<br /><span style="font-weight:700;font-size:11px;">「12月1日〜12月31日」なら末日締め！</span></div>
+                <div class="ui-btn muted">ポイント確認</div>
               </div>
-              <div class="check-detail">
-                好きな色を選び、<span class="ui-btn">他社からの乗り換え（MNP）</span> → <span class="ui-btn">いつでもカエドキプログラム</span> を選択。<br />
-                <span class="ui-price">お客さま負担額：22,033円</span> になっていることを確認して <span class="ui-btn">購入する</span> をタップ！<br />
-                <a class="ext-link" href="https://ahamo.com/products/android/google-pixel-11-256gb/index.html" target="_blank" rel="noopener noreferrer">👉 今すぐ開く：ahamo公式 Google Pixel 11 (256GB) 申込画面</a>
-              </div>
+              <div class="mock-cap">末日締めなら、12/30までの開通で1月分のソフトバンク代（約6,000円）が0円！</div>
             </div>
-          </label>
-
-          <label class="check-item">
-            <input type="checkbox" data-step="d1-6" data-yen="15000" onchange="toggleStep(this)" />
-            <div class="check-content">
-              <div class="check-main-row">
-                <span class="check-main">⑥ 「SIMカード」＋「かけ放題：申し込まない（5分無料つき）」＋「dアカウント新規作成」</span>
-                <span class="reward-tag">⚡ 手数料¥0 +¥15,000</span>
+            <div class="phone-mock">
+              <div class="phone-bar"><span>My SoftBank</span><span>Wi-Fi</span></div>
+              <div class="phone-screen">
+                <div class="ui-title">右上メニューの中</div>
+                <div class="ui-btn muted">契約内容</div>
+                <div class="ui-hit"><span class="hit-badge">2</span>メニュー ＞ アカウント設定<br /><span style="font-weight:700;font-size:11px;">英数字の「SoftBank ID」を紙にメモ！</span></div>
               </div>
-              <div class="check-detail">
-                SIMは一番確実な <span class="ui-btn">SIMカード</span>、かけ放題は5分無料が標準付帯なので <span class="ui-btn">申し込まない</span>、dアカウントは <span class="ui-btn">持っていない（新規作成）</span> を選んでGmailアドレスで作成します（設定した<strong>4桁の暗証番号</strong>も紙にメモ！）。
-              </div>
+              <div class="mock-cap">パスワードが分からなければ、今ここで再設定しておくと後が超ラクです。</div>
             </div>
-          </label>
+          </div>
         </div>
+      </article>
 
-        <div class="callout callout-danger">
-          🛑 <strong>【ここだけ絶対注意！】</strong><br />
-          「MNP予約番号を取得していますか？」と聞かれたら、<strong>必ず <span class="ui-btn">取得していない（持っていない）</span> をタップ！</strong>（<span class="ui-ng">取得している</span> を押すと止まります）
-        </div>
-
-        <div class="check-list">
-          <label class="check-item">
-            <input type="checkbox" data-step="d1-7" data-yen="15000" onchange="toggleStep(this)" />
-            <div class="check-content">
-              <div class="check-main-row">
-                <span class="check-main">⑦ 自動で開くソフトバンク画面にログインし、乗り換え同意ボタンを押す</span>
-                <span class="reward-tag">🔓 ワンストップ突破 +¥15,000</span>
-              </div>
-              <div class="check-detail">
-                乗り換え元で <span class="ui-btn">ソフトバンク</span> を選び、メモしたSoftBank IDでログイン → 一番下までスクロールして同意ボタンを押すと自動でahamo画面に戻ります（※まだ解約されないのでご安心ください）。
-              </div>
+      <!-- Check 3 -->
+      <article class="task-card" data-card="c3">
+        <div class="task-head">
+          <input class="task-check" type="checkbox" id="c3" data-step="c3" data-yen="20000" onchange="toggleStep(this)" />
+          <div class="task-title-area">
+            <div class="task-meta">
+              <span class="tag-time">約1分</span>
+              <span class="tag-must">申込より絶対に先！</span>
+              <span class="tag-yen">+20,000pt</span>
             </div>
-          </label>
-
-          <label class="check-item">
-            <input type="checkbox" data-step="d1-8" data-yen="11121" onchange="toggleStep(this)" />
-            <div class="check-content">
-              <div class="check-main-row">
-                <span class="check-main">⑧ マイナカードをPixel 9の背中に5秒当てて本人確認 → 最短到着日で「注文確定」！</span>
-                <span class="reward-tag">🏆 今日のゴール達成！+¥11,121</span>
+            <h3 class="task-title">③ ahamo「20,000ptプレゼント」に先へエントリーする</h3>
+          </div>
+        </div>
+        <div class="task-body">
+          <div class="alert-box warn">
+            <strong>ここが一番お得になるポイント！</strong><br />
+            申し込んだ<strong>後</strong>だとポイントがもらえません。必ず下の青いボタンから<strong>先にエントリー</strong>してください。<br />
+            この時ログインした<strong>「同じdアカウント」</strong>を、すぐ次の④の申し込みでも使います。
+          </div>
+          <div class="mock-strip cols-2">
+            <div class="phone-mock">
+              <div class="phone-bar"><span>ahamoキャンペーン</span><span>5G/Wi-Fi</span></div>
+              <div class="phone-screen">
+                <div class="ui-title">SIMのみお乗り換えで20,000pt</div>
+                <div class="ui-hit"><span class="hit-badge">1</span>エントリーする</div>
+                <div class="ui-btn muted">まだ申込ボタンは押さない</div>
               </div>
-              <div class="check-detail">
-                ケースを外してPixel 9の背面中央にマイナンバーカードをピタッと5秒当てて読み取り、クレジットカードを入力。受取希望日は<strong>選べる一番早い日（11/28〜30頃）</strong>を選んで注文確定！13桁の受付番号を上部のメモ欄に控えたら<strong>今日のミッション完全クリア</strong>です！
-              </div>
+              <div class="mock-cap">エントリーボタンを押してdアカウントでログインします。</div>
             </div>
-          </label>
+            <div class="phone-mock">
+              <div class="phone-bar"><span>エントリー完了画面</span><span>Wi-Fi</span></div>
+              <div class="phone-screen">
+                <div class="ui-title">確認</div>
+                <div class="ui-hit"><span class="hit-badge">2</span>「エントリー済み」を確認！</div>
+                <div class="ui-btn muted">画面を閉じて④へ進む</div>
+              </div>
+              <div class="mock-cap">11月と同じdアカウントを使うと失敗しにくく安心です。</div>
+            </div>
+          </div>
+          <div class="btn-row">
+            <a class="cta-link primary" href="https://ahamo.com/special/lp/dpointcp/001.html" target="_blank" rel="noopener noreferrer">① ahamo 20,000ptエントリー画面を開く ↗</a>
+            <a class="cta-link outline" href="https://ahamo.com/campaigns/index.html" target="_blank" rel="noopener noreferrer">ahamo キャンペーン一覧 ↗</a>
+          </div>
         </div>
+      </article>
 
-        <div id="day1-finish-banner" class="day1-finish-banner">
-          🎉 <strong>お見事です！！1日目の注文ミッション完全クリアです！！</strong><br />
-          これで4.3万円割引のPixel 11確保＆11月末開通ルートに乗りました！今日はもうスマホを閉じてゆっくり休んでください（AmazonでPixel 11用のケースとガラスフィルムだけポチっておくと完璧です）。続きは端末が届いた日に「② 週末到着日」タブを開くだけです！
+      <!-- Check 4 -->
+      <article class="task-card" data-card="c4">
+        <div class="task-head">
+          <input class="task-check" type="checkbox" id="c4" data-step="c4" data-yen="5000" onchange="toggleStep(this)" />
+          <div class="task-title-area">
+            <div class="task-meta">
+              <span class="tag-time">約10分</span>
+              <span class="tag-must">スマホ本体は買わない！</span>
+            </div>
+            <h3 class="task-title">④ ahamo公式で「SIMのみ（eSIM）」を申し込む</h3>
+          </div>
         </div>
+        <div class="task-body">
+          <p class="task-desc">
+            今回はスマホ本体を選ばず、<strong>「SIMのみ（eSIM）」</strong>で申し込みます。だから分割ローンの審査はありません！
+          </p>
+          <div class="mock-strip">
+            <div class="phone-mock">
+              <div class="phone-bar"><span>ahamo 申込 1/3</span><span>Wi-Fi</span></div>
+              <div class="phone-screen">
+                <div class="ui-title">買い方を選ぶ</div>
+                <div class="ui-btn ng">スマホ本体を買う</div>
+                <div class="ui-hit"><span class="hit-badge">1</span>SIMのみを購入<br />➔ 「eSIM」を選ぶ</div>
+              </div>
+              <div class="mock-cap">本体を買わないので、10万円超のローン審査がゼロになります！</div>
+            </div>
+            <div class="phone-mock">
+              <div class="phone-bar"><span>ahamo 申込 2/3</span><span>Wi-Fi</span></div>
+              <div class="phone-screen">
+                <div class="ui-title">他社からの乗り換え（MNP）</div>
+                <div class="ui-btn ng">予約番号を取得している</div>
+                <div class="ui-hit"><span class="hit-badge">2</span>予約番号は<br />「取得していない」を押す！</div>
+              </div>
+              <div class="mock-cap">自動でソフトバンク画面が開くので、②のSoftBank IDを入れて同意を押します。</div>
+            </div>
+            <div class="phone-mock">
+              <div class="phone-bar"><span>ahamo 申込 3/3</span><span>Wi-Fi</span></div>
+              <div class="phone-screen">
+                <div class="ui-title">アカウント＆本人確認</div>
+                <div class="ui-hit"><span class="hit-badge">3</span>③と同じdアカウント<br />＋マイナカードを背中に5秒！</div>
+                <div class="ui-btn muted">ケースは外して当てます</div>
+              </div>
+              <div class="mock-cap">届いたメールの「受付番号」を上のメモ欄に控えたら申込完了！</div>
+            </div>
+          </div>
+          <div class="btn-row">
+            <a class="cta-link primary" href="https://ahamo.com/" target="_blank" rel="noopener noreferrer">ahamo公式サイトから申し込む ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Check 5 -->
+      <article class="task-card" data-card="c5">
+        <div class="task-head">
+          <input class="task-check" type="checkbox" id="c5" data-step="c5" data-yen="4000" onchange="toggleStep(this)" />
+          <div class="task-title-area">
+            <div class="task-meta">
+              <span class="tag-time">約3分</span>
+              <span class="tag-must">朝9:00〜夜20:00に実施</span>
+            </div>
+            <h3 class="task-title">⑤ メールが届いたら「開通ボタン」を押して、今のPixel 9でeSIMをオンにする</h3>
+          </div>
+        </div>
+        <div class="task-body">
+          <p class="task-desc">
+            eSIMは郵送がないので、最短当日〜翌日にメールで「準備できました！」と届きます。<strong>おうちのWi-Fiに繋がった状態</strong>で下の①→③を進めます。
+          </p>
+          <div class="mock-strip">
+            <div class="phone-mock">
+              <div class="phone-bar"><span>ahamo マイページ</span><span>Wi-Fi</span></div>
+              <div class="phone-screen">
+                <div class="ui-title">開通手続き</div>
+                <div class="ui-hit"><span class="hit-badge">1</span>切り替え（開通）を<br />タップする</div>
+              </div>
+              <div class="mock-cap">この瞬間にソフトバンクが自動で解約されます（電話不要！）。</div>
+            </div>
+            <div class="phone-mock">
+              <div class="phone-bar"><span>Pixel 9 の画面</span><span>Wi-Fi</span></div>
+              <div class="phone-screen">
+                <div class="ui-title">eSIMの追加</div>
+                <div class="ui-hit"><span class="hit-badge">2</span>案内どおり<br />eSIMをダウンロード</div>
+              </div>
+              <div class="mock-cap">ダウンロード中はWi-Fiを切らないようにします。</div>
+            </div>
+            <div class="phone-mock">
+              <div class="phone-bar"><span>電話アプリ</span><span>5G</span></div>
+              <div class="phone-screen">
+                <div class="ui-title">つながるかテスト</div>
+                <div class="ui-hit"><span class="hit-badge">3</span>「111」に発信！</div>
+                <div class="ui-btn muted">無料ガイダンスが鳴れば成功</div>
+              </div>
+              <div class="mock-cap">ガイダンスが聞こえれば、今のPixel 9でahamoが開通完了です！</div>
+            </div>
+          </div>
+
+          <div class="alert-box backup">
+            <strong>🛟 もし万一、ahamoの審査にまた落ちてしまった時の「第2候補（保険）」</strong><br />
+            11月に3回申し込んだ履歴の影響でahamoが通らなかった場合は、<strong>すぐ「LINEMO（ラインモ）のeSIM」</strong>に切り替えましょう！<br />
+            ソフトバンクと同じグループなので、<strong>MNP予約番号不要・My SoftBankにログインするだけ</strong>で番号移行＆最短当日eSIM開通できます（3GB 990円／30GB＋5分通話 2,970円）。
+            <div class="btn-row" style="margin-top:8px;">
+              <a class="cta-link outline" href="https://www.linemo.jp/process/own_network.html?from=sb" target="_blank" rel="noopener noreferrer">LINEMO（ソフトバンクからの乗り換え公式） ↗</a>
+              <a class="cta-link outline" href="https://www.linemo.jp/campaign/" target="_blank" rel="noopener noreferrer">LINEMO キャンペーン一覧 ↗</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Check 6 -->
+      <article class="task-card" data-card="c6">
+        <div class="task-head">
+          <input class="task-check" type="checkbox" id="c6" data-step="c6" data-yen="50000" onchange="toggleStep(this)" />
+          <div class="task-title-area">
+            <div class="task-meta">
+              <span class="tag-time">約5分</span>
+              <span class="tag-must">【12月31日までに絶対！】</span>
+              <span class="tag-yen">返却枠を確保！</span>
+            </div>
+            <h3 class="task-title">⑥ ChromeでMy SoftBankを開き、「▶ 特典を利用する（返却キット申込）」を押す</h3>
+          </div>
+        </div>
+        <div class="task-body">
+          <div class="alert-box danger">
+            <strong>大晦日までに押すだけで、投函期限が「来年1月31日」まで伸びます！</strong><br />
+            乗り換え後は「My SoftBankアプリ」からは入れません。必ず<strong>Chromeブラウザ</strong>から<strong>「ソフトバンクをご解約済みのお客さま」</strong>を押し、②でメモした<strong>SoftBank ID</strong>でログインしてください。
+          </div>
+
+          <div class="split-guide">
+            <figure class="real-shot">
+              <img src="./assets/sb-tokusapo-step1.jpg" alt="ソフトバンク公式My SoftBank画面の赤枠『特典を利用する』ボタン" />
+              <figcaption>【公式画面】赤枠の「▶ 特典を利用する」を押すだけ！（※画面例はPixel 6aですが、実際の画面ではPixel 9と表示されます）</figcaption>
+            </figure>
+            <ol class="numbered-list">
+              <li>下の青いボタンから <strong>My SoftBank</strong> をChromeブラウザで開きます。</li>
+              <li>画面下にある <strong>「ソフトバンクをご解約済みのお客さま」</strong> をタップし、メモした <strong>SoftBank ID とパスワード</strong> でログインします。</li>
+              <li>左の写真のように、オプションサービス内の <strong>「新トクするサポート（スタンダード）[Google Pixel 9]」</strong> を探し、赤い枠の <strong>「▶ 特典を利用する」</strong> を押します。</li>
+              <li>送付キットの届け先を確認して申込完了！これで<strong>古いPixel 9をポストに入れる期限が「2027年1月31日（査定完了まで）」</strong>になります。</li>
+              <li>※「あんしん保証パック」が付いている場合は、1月の査定完了メールが届いた後に解除確認します。</li>
+            </ol>
+          </div>
+
+          <div class="btn-row">
+            <a class="cta-link primary" href="https://my.softbank.jp/" target="_blank" rel="noopener noreferrer">My SoftBank を開く（Chrome） ↗</a>
+            <a class="cta-link outline" href="https://www.softbank.jp/online-shop/guides/new-tokusuru-support-trade-in/" target="_blank" rel="noopener noreferrer">ソフトバンク公式・返却申込の手順書 ↗</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- STEP 2                                                           -->
+    <!-- ================================================================ -->
+    <section class="step-section" id="step-2" data-step-section="2">
+      <div class="step-banner s2">
+        <div class="step-kicker">STEP 2 ｜ 年末年始〜1月3日ごろ・お店かネットで5分</div>
+        <h2>新しい「SIMフリースマホ本体」を一括払いで買う</h2>
+        <p>量販店の「SIMフリー単体売り場」なら、携帯カウンターの行列ゼロ・レジ5分で当日持ち帰りできます。ネット購入でも1月3日〜5日ごろに届けば余裕です！</p>
+      </div>
+
+      <div class="devices-grid">
+        <!-- Pixel 11 -->
+        <article class="device-card featured">
+          <span class="device-badge crown">👑 本命・主役（12Pプレイブック完全対応）</span>
+          <div class="device-img-box">
+            <img src="./assets/device-pixel11.jpg" alt="Google Pixel 11 SIMフリー実機写真（4色）" />
+          </div>
+          <h3 class="device-name">Google Pixel 11（256GB・SIMフリー）</h3>
+          <div class="device-price">
+            価格.com最安圏 <strong>約112,500円〜</strong><br />
+            Googleストア公式：136,800円<br />
+            <span style="color:#166534;font-weight:800;">ahamo 20,000pt還元込みで 実質 約9.2万〜11.6万円台</span>
+          </div>
+          <ul class="device-points">
+            <li>無印初の<strong>光学5倍望遠</strong>で遠くの文字もくっきり文字起こし</li>
+            <li>AI音声清書・2階建てステルス要塞など、12Pプレイブックの全機能が使える本命！</li>
+          </ul>
+          <div class="device-links">
+            <a class="main" href="https://store.google.com/jp/product/pixel_11?hl=ja" target="_blank" rel="noopener noreferrer">Googleストア公式を見る ↗</a>
+            <a class="sub" href="https://www.yodobashi.com/product/100000001010105952/" target="_blank" rel="noopener noreferrer">ヨドバシ.com（256GB・在庫確認） ↗</a>
+            <a class="sub" href="https://kakaku.com/keitai/smartphone/model/M0000001229/" target="_blank" rel="noopener noreferrer">価格.comで最安値を比べる ↗</a>
+          </div>
+        </article>
+
+        <!-- Pixel 10a -->
+        <article class="device-card">
+          <span class="device-badge value">💡 10万円以下に抑える</span>
+          <div class="device-img-box">
+            <img src="./assets/device-pixel10a.jpg" alt="Google Pixel 10a SIMフリー実機写真（4色）" />
+          </div>
+          <h3 class="device-name">Google Pixel 10a（SIMフリー）</h3>
+          <div class="device-price">
+            実売目安（128GB） <strong>約89,800円〜92,800円</strong><br />
+            <span style="color:#166534;font-weight:800;">ahamo 20,000pt還元込みで 実質 約7万円前後</span>
+          </div>
+          <ul class="device-points">
+            <li>10万円以内に収めつつ、今のPixel 9と同じ操作感＆AIカメラを継承</li>
+            <li>背面がスッキリフラットで持ちやすく、仕事も日常もサクサク</li>
+          </ul>
+          <div class="device-links">
+            <a class="main" href="https://store.google.com/jp/product/pixel_10a?hl=ja" target="_blank" rel="noopener noreferrer">Googleストア公式を見る ↗</a>
+            <a class="sub" href="https://kakaku.com/keitai/smartphone/model/M0000001199/" target="_blank" rel="noopener noreferrer">価格.comで最安値を比べる ↗</a>
+          </div>
+        </article>
+
+        <!-- AQUOS sense11 -->
+        <article class="device-card">
+          <span class="device-badge light">🪶 軽さ157g・電池持ち重視</span>
+          <div class="device-img-box">
+            <img src="./assets/device-aquos-sense11.jpg" alt="SHARP AQUOS sense11 SIMフリー実機写真（4色）" />
+          </div>
+          <h3 class="device-name">SHARP AQUOS sense11（SIMフリー）</h3>
+          <div class="device-price">
+            実売目安 <strong>約78,200円〜94,600円</strong><br />
+            <span style="color:#c2410c;font-weight:800;">1/14購入まで公式 8,000円キャッシュバック対象！</span><br />
+            <span style="color:#166534;font-weight:800;">W特典込みで 実質 約5万〜6万円台</span>
+          </div>
+          <ul class="device-points">
+            <li>驚きの<strong>軽さ157g</strong>＆大容量<strong>5,000mAh電池</strong></li>
+            <li>2026年11月発売の最新モデル。コスパと軽さ重視なら最強候補</li>
+          </ul>
+          <div class="device-links">
+            <a class="main" href="https://cocorostore.jp.sharp/smartdevice/sh-m37" target="_blank" rel="noopener noreferrer">シャープ公式（8,000円CB案内） ↗</a>
+            <a class="sub" href="https://www.biccamera.com/bc/item/15786326/" target="_blank" rel="noopener noreferrer">ビックカメラ.com（256GB） ↗</a>
+            <a class="sub" href="https://kakaku.com/keitai/smartphone/model/M0000001246/" target="_blank" rel="noopener noreferrer">価格.comで最安値を比べる ↗</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Check 7 -->
+      <article class="task-card" data-card="c7">
+        <div class="task-head">
+          <input class="task-check" type="checkbox" id="c7" data-step="c7" data-yen="10000" onchange="toggleStep(this)" />
+          <div class="task-title-area">
+            <div class="task-meta">
+              <span class="tag-time">約5分</span>
+              <span class="tag-yen">一括購入で2年縛り卒業</span>
+            </div>
+            <h3 class="task-title">⑦ 好きな1台を選んで「SIMフリー本体」を一括購入する</h3>
+          </div>
+        </div>
+        <div class="task-body">
+          <p class="task-desc">
+            お店で買う時は「携帯契約コーナー」ではなく、<strong>「SIMフリースマホ本体だけ買いたいです」</strong>とレジで伝えれば、分割審査なし・5分でお会計できます！ケースとガラスフィルムも一緒に買っておくと安心です。
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- STEP 3                                                           -->
+    <!-- ================================================================ -->
+    <section class="step-section" id="step-3" data-step-section="3">
+      <div class="step-banner s3">
+        <div class="step-kicker">STEP 3 ｜ 1月5日〜10日ごろ・自宅で約60分（朝9:00〜夜20:00）</div>
+        <h2>新しいスマホへお引っ越し → 古いPixel 9をポストへ投函！</h2>
+        <p>お正月明けにゆっくり作業して大丈夫。1月10日ごろまでにポストへ入れれば、1月31日の査定完了期限に余裕で間に合います！</p>
+      </div>
+
+      <div class="alert-box danger">
+        <strong>🛑 最初の絶対お約束！</strong><br />
+        新しいスマホで電話（<strong>111</strong>）が繋がり、LINEとおサイフケータイが全部動くまで、<strong>古いPixel 9の初期化やeSIM削除は絶対にしないでください！</strong>（途中で古いPixel 9に確認SMSが届きます）
+      </div>
+
+      <!-- Check 8 -->
+      <article class="task-card" data-card="c8">
+        <div class="task-head">
+          <input class="task-check" type="checkbox" id="c8" data-step="c8" data-yen="5000" onchange="toggleStep(this)" />
+          <div class="task-title-area">
+            <div class="task-meta">
+              <span class="tag-time">約10分</span>
+              <span class="tag-yen">残高・トーク保護</span>
+            </div>
+            <h3 class="task-title">⑧ 古いPixel 9の「交通系ICを預ける」＋「LINEバックアップ」をする</h3>
+          </div>
+        </div>
+        <div class="task-body">
+          <div class="mock-strip cols-2">
+            <div class="phone-mock">
+              <div class="phone-bar"><span>おサイフケータイ</span><span>Wi-Fi</span></div>
+              <div class="phone-screen">
+                <div class="ui-title">マイ サービス ＞ 交通系IC</div>
+                <div class="ui-btn muted">メインカードの確認・切替（文字をタップ）</div>
+                <div class="ui-hit"><span class="hit-badge">1</span>カードを預ける<br />（機種変更）</div>
+              </div>
+              <div class="mock-cap">「カードを預けました」と出たら退避OK！残高はGoogleアカウントで守られます。</div>
+            </div>
+            <div class="phone-mock">
+              <div class="phone-bar"><span>LINEアプリ</span><span>Wi-Fi</span></div>
+              <div class="phone-screen">
+                <div class="ui-title">設定 ＞ トークのバックアップ</div>
+                <div class="ui-hit"><span class="hit-badge">2</span>今すぐバックアップ</div>
+                <div class="ui-btn muted">完了マークを確認！</div>
+              </div>
+              <div class="mock-cap">大事なトーク履歴を全部Googleドライブに保存します。</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Check 9 -->
+      <article class="task-card" data-card="c9">
+        <div class="task-head">
+          <input class="task-check" type="checkbox" id="c9" data-step="c9" data-yen="5000" onchange="toggleStep(this)" />
+          <div class="task-title-area">
+            <div class="task-meta">
+              <span class="tag-time">約25分</span>
+              <span class="tag-yen">写真・アプリ丸ごと引越</span>
+            </div>
+            <h3 class="task-title">⑨ 新しいスマホと古いPixel 9をケーブルでつないで「コピー」する</h3>
+          </div>
+        </div>
+        <div class="task-body">
+          <div class="split-guide">
+            <figure class="real-shot">
+              <img src="./assets/scene-unboxing.jpg" alt="新しいスマホの箱を開封しているイメージ" />
+              <figcaption>箱の中に入っている白いケーブル（両端がUSB-C）を使うと一番速く確実にコピーできます！</figcaption>
+            </figure>
+            <ol class="numbered-list">
+              <li>新しいスマホの電源を入れて、おうちの <strong>Wi-Fi</strong> に繋ぎます。</li>
+              <li>画面の案内にそって、箱の中の <strong>白いケーブル</strong> で古いPixel 9と2台を直接つなぎます。</li>
+              <li><strong>「コピー」</strong> を押して20分ほど待つだけで、写真・連絡先・アプリがまるごと引っ越しできます。</li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <!-- Check 10 -->
+      <article class="task-card" data-card="c10">
+        <div class="task-head">
+          <input class="task-check" type="checkbox" id="c10" data-step="c10" data-yen="5000" onchange="toggleStep(this)" />
+          <div class="task-title-area">
+            <div class="task-meta">
+              <span class="tag-time">約15分</span>
+              <span class="tag-must">無料0円・受付9:00〜20:00</span>
+            </div>
+            <h3 class="task-title">⑩ eSIM（電話番号）を古いPixel 9から新しいスマホへ移す</h3>
+          </div>
+        </div>
+        <div class="task-body">
+          <p class="task-desc">
+            ここが一番大事な画面です！<strong>赤い丸 ① → ② → ③</strong> のとおりに押せば、無料で安全に電話番号が移ります。
+          </p>
+          <div class="mock-strip">
+            <div class="phone-mock">
+              <div class="phone-bar"><span>新しいスマホ</span><span>Wi-Fi</span></div>
+              <div class="phone-screen">
+                <div class="ui-title">設定 ＞ デバイス情報</div>
+                <div class="ui-btn muted">SIMのステータス</div>
+                <div class="ui-hit"><span class="hit-badge">1</span>EID（32桁の数字）を<br />コピー or メモ！</div>
+              </div>
+              <div class="mock-cap">この32桁の番号が、新しいスマホの名札です。</div>
+            </div>
+            <div class="phone-mock">
+              <div class="phone-bar"><span>ahamo 手続き画面</span><span>Wi-Fi</span></div>
+              <div class="phone-screen">
+                <div class="ui-title">eSIMの発行方法</div>
+                <div class="ui-btn ng">eSIM利用中の機種で再発行</div>
+                <div class="ui-hit"><span class="hit-badge">2</span>新しい機種（持ち込み）<br />でeSIM発行 ＋ EID入力</div>
+              </div>
+              <div class="mock-cap">❌「利用中の機種」は絶対に押さないでください（エラーになります）。</div>
+            </div>
+            <div class="phone-mock">
+              <div class="phone-bar"><span>SMS認証 → 開通</span><span>5G</span></div>
+              <div class="phone-screen">
+                <div class="ui-title">最終仕上げ</div>
+                <div class="ui-hit"><span class="hit-badge">3</span>古いPixel 9に届いた<br />SMSコードを入力 → ダウンロード</div>
+                <div class="ui-btn muted">最後に「111」に発信！</div>
+              </div>
+              <div class="mock-cap">新しいスマホで「111」が繋がれば電話番号の引っ越し大成功！</div>
+            </div>
+          </div>
+          <div class="btn-row">
+            <a class="cta-link orange" href="https://ahamo.com/flow/how-to-change-esim/index.html" target="_blank" rel="noopener noreferrer">ahamo公式・eSIM再発行の手順ページ ↗</a>
+            <a class="cta-link outline" href="https://www.linemo.jp/process/esim_transfer/" target="_blank" rel="noopener noreferrer">LINEMOで契約した人向け：eSIM転送手順 ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Check 11 -->
+      <article class="task-card" data-card="c11">
+        <div class="task-head">
+          <input class="task-check" type="checkbox" id="c11" data-step="c11" data-yen="4000" onchange="toggleStep(this)" />
+          <div class="task-title-area">
+            <div class="task-meta">
+              <span class="tag-time">約5分</span>
+              <span class="tag-yen">改札・決済復活</span>
+            </div>
+            <h3 class="task-title">⑪ 新しいスマホで「交通系ICを受け取る」＆「Googleウォレット・LINE確認」</h3>
+          </div>
+        </div>
+        <div class="task-body">
+          <ol class="numbered-list">
+            <li>新しいスマホの「おサイフケータイ アプリ」を開き、古いPixel 9と同じGoogleアカウントでログイン → マイ サービスから交通系ICを <strong>「受け取る → メインカードにする」</strong> にします。</li>
+            <li>「Google ウォレット」を開き、タッチ決済（iD / QUICPay 等）が使えるか確認します。</li>
+            <li>LINE・銀行アプリ・仕事で使う2段階認証アプリにログインできるか確認します。</li>
+          </ol>
+        </div>
+      </article>
+
+      <!-- Check 12 -->
+      <article class="task-card" data-card="c12">
+        <div class="task-head">
+          <input class="task-check" type="checkbox" id="c12" data-step="c12" data-yen="10000" onchange="toggleStep(this)" />
+          <div class="task-title-area">
+            <div class="task-meta">
+              <span class="tag-time">玄関受取</span>
+              <span class="tag-yen">返却箱到着</span>
+            </div>
+            <h3 class="task-title">⑫ 佐川急便で届いたソフトバンクの送付キットを受け取る</h3>
+          </div>
+        </div>
+        <div class="task-body">
+          <p class="task-desc">
+            STEP 1 の⑥で申し込んだ箱が1週間前後で届きます。<strong>本人確認配達</strong>なので、ご本人が玄関で<strong>マイナンバーカード（または免許証）</strong>を見せて受け取ってください。
+          </p>
+        </div>
+      </article>
+
+      <!-- Check 13 -->
+      <article class="task-card" data-card="c13">
+        <div class="task-head">
+          <input class="task-check" type="checkbox" id="c13" data-step="c13" data-yen="60000" onchange="toggleStep(this)" />
+          <div class="task-title-area">
+            <div class="task-meta">
+              <span class="tag-time">約10分</span>
+              <span class="tag-must">1月10日ごろまでに投函！</span>
+              <span class="tag-yen">残債約17万円が0円！</span>
+            </div>
+            <h3 class="task-title">⑬ 古いPixel 9の「初期化3大チェック」をして郵便ポストへ投函！</h3>
+          </div>
+        </div>
+        <div class="task-body">
+          <div class="alert-box warn">
+            <strong>ここを忘れると「査定NG（22,000円請求）」になることがあるので、必ず3つ全部チェック！</strong>
+          </div>
+          <div class="mock-strip">
+            <div class="phone-mock">
+              <div class="phone-bar"><span>チェック 1/3</span><span>Wi-Fi</span></div>
+              <div class="phone-screen">
+                <div class="ui-title">おサイフケータイ アプリ</div>
+                <div class="ui-btn muted">左上メニュー ＞ サポート・規約</div>
+                <div class="ui-hit"><span class="hit-badge">1</span>メモリ使用状況が<br />「未利用（0ブロック）」</div>
+              </div>
+              <div class="mock-cap">残っていたら「設定 ＞ システム ＞ リセットオプション ＞ おサイフケータイ メモリ消去」を押します。</div>
+            </div>
+            <div class="phone-mock">
+              <div class="phone-bar"><span>チェック 2/3</span><span>Wi-Fi</span></div>
+              <div class="phone-screen">
+                <div class="ui-title">盗難ロック防止</div>
+                <div class="ui-btn muted">設定 ＞ パスワードとアカウント</div>
+                <div class="ui-hit"><span class="hit-badge">2</span>自分のGoogleアカウントを<br />手動で「削除」する！</div>
+              </div>
+              <div class="mock-cap">先に手動で消しておくと、査定時のロック判定トラブルを防げます。</div>
+            </div>
+            <div class="phone-mock">
+              <div class="phone-bar"><span>チェック 3/3</span><span>完了</span></div>
+              <div class="phone-screen">
+                <div class="ui-title">リセット＆梱包</div>
+                <div class="ui-hit"><span class="hit-badge">3</span>すべてのデータを消去<br />➔ 本体のみ袋に入れて投函！</div>
+              </div>
+              <div class="mock-cap">外箱やケーブルは不要！古いソフトバンク物理SIMがあれば抜いて破棄します。</div>
+            </div>
+          </div>
+          <ol class="numbered-list">
+            <li>プチプチ袋に <strong>「Pixel 9本体のみ」</strong> と <strong>記入済みの申込書</strong> を入れて封をします。</li>
+            <li>伝票の <strong>追跡番号の控えシールを剥がして保管</strong> し（上のメモ欄にも控えておくと完璧！）、<strong>1月10日ごろまでに郵便ポストへ投函</strong> します。</li>
+            <li>※送付から査定完了まで最大3週間ほどかかるため、1月10日ごろまでに投函すれば1月31日の期限に余裕で間に合います！査定完了メールが届けば<strong>全ミッション完全クリア</strong>です！</li>
+          </ol>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===== Existing 12-Page Playbook Link ===== -->
+    <section class="playbook-card">
+      <div>
+        <h3>🎁 新スマホが届いたらこちらもどうぞ！</h3>
+        <p>前スレで作った「赤丸①②③ 迷わない実践プレイブック（全12ページ）」もそのまま使えます。</p>
+      </div>
+      <div class="playbook-actions">
+        <a class="pb-web" href="./pixel11-master-book.html">📖 Web版 12Pを開く</a>
+        <a class="pb-pdf" href="./Pixel11_Master_Book.pdf">📥 A4カラーPDFを開く</a>
       </div>
     </section>
 
-    <div id="next-days-prompt" class="next-days-prompt">
-      <button type="button" class="show-all-btn" onclick="filterDay('all')">👀 2日目以降（到着日・12/1返却）の手順も予習で見る場合はこちらをタップ</button>
-    </div>
-
-    <!-- ==================== DAY 2 (初期は非表示にして認知負荷をゼロに！) ==================== -->
-    <section id="section-day-2" class="day-section day-2 hidden-day" data-section="2">
-      <div class="day-header">
-        <div class="day-title-wrap">
-          <span class="day-pill">2日目｜新スマホ到着</span>
-          <h2 class="day-heading">到着日（目安 11/28〜30）：おサイフ預入・開通・丸ごとデータ移行</h2>
-        </div>
-        <span class="time-badge">⏱️ 所要：約60分（朝9:00〜夜20:00に実施）</span>
-      </div>
-
-      <div class="day-body">
-        <div class="callout callout-warn">
-          ⚠️ <strong>自宅のWi-Fiが繋がる場所で、必ず「朝9:00〜夜20:00」の間に始めてください！</strong>（MNP開通受付は夜21:00まで）
-        </div>
-
-        <h3 class="step-group-title"><span class="step-num">STEP 4</span> 【SIMを抜く前に！】古いPixel 9のおサイフケータイを預ける（10分）</h3>
-        <div class="check-list">
-          <label class="check-item">
-            <input type="checkbox" data-step="d2-1" data-yen="3000" onchange="toggleStep(this)" />
-            <div class="check-content">
-              <div class="check-main-row">
-                <span class="check-main">⑨ 古いPixel 9の「おサイフケータイ アプリ」で交通系IC（Suica/PASMO/ICOCA）を「預ける」</span>
-                <span class="reward-tag">🚃 残高保護</span>
-              </div>
-              <div class="check-detail">
-                1. 古いPixel 9で<strong>「おサイフケータイ アプリ」</strong>を開き、左上メニューでログイン中のGoogleアカウント（<code>@gmail.com</code>）を確認。<br />
-                2. <span class="ui-btn">マイ サービス</span> → 交通系カードの <span class="ui-btn">メインカードの確認・切替</span>（※絵ではなく文字をタップ）→ <span class="ui-btn">カードを預ける（機種変更）</span> → <span class="ui-btn">預ける</span> をタップ。<br />
-                3. <strong>「カードを預けました」</strong>と出たら退避完了！（LINEも設定 → トークのバックアップ → <span class="ui-btn">今すぐバックアップ</span> を押しておきます）
-              </div>
-            </div>
-          </label>
-        </div>
-
-        <h3 class="step-group-title"><span class="step-num">STEP 5</span> 新しいPixel 11にSIMカードを入れて「ahamo開通」を押す（10分）</h3>
-        <div class="check-list">
-          <label class="check-item">
-            <input type="checkbox" data-step="d2-2" data-yen="2000" onchange="toggleStep(this)" />
-            <div class="check-content">
-              <div class="check-main-row">
-                <span class="check-main">⑩ 届いた「ahamoのSIMカード」を新しいPixel 11に差し込む</span>
-                <span class="reward-tag">📲 セット完了</span>
-              </div>
-              <div class="check-detail">
-                台紙から一番小さいSIMカード（nanoSIM）を外し、Pixel 11箱内の金属ピンを本体側面の穴にグッと刺して出たトレイに乗せ、奥まで戻します。
-              </div>
-            </div>
-          </label>
-
-          <label class="check-item">
-            <input type="checkbox" data-step="d2-3" data-yen="5000" onchange="toggleStep(this)" />
-            <div class="check-content">
-              <div class="check-main-row">
-                <span class="check-main">⑪ 古いPixel 9（Wi-Fi接続）からahamoの「開通する」ボタンを押す！</span>
-                <span class="reward-tag">🎉 SB自動解約＆開通！</span>
-              </div>
-              <div class="check-detail">
-                ahamoサイト（またはアプリの「配送状況・開通へ」）にログインし、<span class="ui-btn">切り替え（開通）のお手続きへ</span> → <span class="ui-btn">開通する</span> をタップ！この瞬間にソフトバンクが自動解約され、電話番号がPixel 11へ移ります。
-              </div>
-            </div>
-          </label>
-        </div>
-
-        <h3 class="step-group-title"><span class="step-num">STEP 6</span> ケーブル1本で丸ごとコピー ＆ おサイフケータイ受け取り（40分）</h3>
-        <div class="check-list">
-          <label class="check-item">
-            <input type="checkbox" data-step="d2-4" data-yen="2000" onchange="toggleStep(this)" />
-            <div class="check-content">
-              <div class="check-main-row">
-                <span class="check-main">⑫ 新しいPixel 11を起動し、付属ケーブルで2台をつないで丸ごとコピー＆「111」発信テスト</span>
-                <span class="reward-tag">📦 データ引越完了</span>
-              </div>
-              <div class="check-detail">
-                Pixel 11を起動して自宅Wi-Fiに繋ぎ、箱内の白いUSB-CケーブルでPixel 9と直接つないで <span class="ui-btn">コピー</span> をタップ！完了後に電話アプリで <strong>「111」</strong>（無料テスト）に発信して繋がればOK！
-              </div>
-            </div>
-          </label>
-
-          <label class="check-item">
-            <input type="checkbox" data-step="d2-5" data-yen="2000" onchange="toggleStep(this)" />
-            <div class="check-content">
-              <div class="check-main-row">
-                <span class="check-main">⑬ 新しいPixel 11の「おサイフケータイ アプリ」で交通系ICを「受け取る」</span>
-                <span class="reward-tag">🚃 改札タッチ復活</span>
-              </div>
-              <div class="check-detail">
-                古いPixel 9と同じGoogleアカウントでログイン → <span class="ui-btn">マイ サービス</span> の <span class="ui-btn">●●系ICカードの受け取り</span> → <span class="ui-btn">受け取る</span> → <span class="ui-btn">メインカードにする</span> を確認。
-              </div>
-            </div>
-          </label>
-
-          <label class="check-item">
-            <input type="checkbox" data-step="d2-6" data-yen="1000" onchange="toggleStep(this)" />
-            <div class="check-content">
-              <div class="check-main-row">
-                <span class="check-main">⑭ 「Google ウォレット」を開いて iD / QUICPay（タッチ決済）を有効化する</span>
-                <span class="reward-tag">💳 店舗タッチ復活</span>
-              </div>
-              <div class="check-detail">
-                「Google ウォレット」を開き、カード裏面3桁のコードとSMS認証を入れるだけでタッチ決済が復活します（LINE・PayPayもログイン確認）。<br />
-                <strong>※古いPixel 9はまだ初期化せず、2〜3日お守りとして机に置いておきます！</strong>
-              </div>
-            </div>
-          </label>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== DAY 3 ==================== -->
-    <section id="section-day-3" class="day-section day-3 hidden-day" data-section="3">
-      <div class="day-header">
-        <div class="day-title-wrap">
-          <span class="day-pill">3日目｜12月1日解禁</span>
-          <h2 class="day-heading">2026年12月1日(火)以降：WebからPixel 9の返却キットを申し込む</h2>
-        </div>
-        <span class="time-badge">⏱️ 所要時間：約10分</span>
-      </div>
-
-      <div class="day-body">
-        <div class="callout callout-danger">
-          🛑 <strong>MNP後は「My SoftBankアプリ」からは入れません！必ず「Wi-Fi接続 ＋ Chromeブラウザ」から入ります。</strong>
-        </div>
-
-        <div class="check-list">
-          <label class="check-item">
-            <input type="checkbox" data-step="d3-1" data-yen="3000" onchange="toggleStep(this)" />
-            <div class="check-content">
-              <div class="check-main-row">
-                <span class="check-main">⑮ 【必ず12月1日以降】解約済み向けMy SoftBank（Web）から「特典を利用する」を押す</span>
-                <span class="reward-tag">📦 無料回収箱手配</span>
-              </div>
-              <div class="check-detail">
-                Chromeで「My SoftBank」を開き、画面下の <span class="ui-btn">ソフトバンクをご解約済みのお客さま（My SoftBankトップへ）</span> からSoftBank IDでログイン。<code>新トクするサポート（スタンダード）[Google Pixel 9]</code> の <span class="ui-btn">▶ 特典を利用する</span> を押して送付キットを取り寄せます。
-              </div>
-            </div>
-          </label>
-
-          <label class="check-item">
-            <input type="checkbox" data-step="d3-2" data-yen="2000" onchange="toggleStep(this)" />
-            <div class="check-content">
-              <div class="check-main-row">
-                <span class="check-main">⑯ Pixel 9に「あんしん保証パック」が付いていたら解除する</span>
-                <span class="reward-tag">✂️ 継続課金カット</span>
-              </div>
-              <div class="check-detail">
-                オプション一覧に「あんしん保証パック」が残っていれば、割れ・故障がないことを確認して <span class="ui-btn">解除</span> します。
-              </div>
-            </div>
-          </label>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== DAY 4 ==================== -->
-    <section id="section-day-4" class="day-section day-4 hidden-day" data-section="4">
-      <div class="day-header">
-        <div class="day-title-wrap">
-          <span class="day-pill">4日目｜フィニッシュ</span>
-          <h2 class="day-heading">12月中旬頃：玄関受取 → 3大チェック初期化 → ポスト投函</h2>
-        </div>
-        <span class="time-badge">⏱️ 所要時間：約20分</span>
-      </div>
-
-      <div class="day-body">
-        <div class="check-list">
-          <label class="check-item">
-            <input type="checkbox" data-step="d4-1" data-yen="1000" onchange="toggleStep(this)" />
-            <div class="check-content">
-              <div class="check-main-row">
-                <span class="check-main">⑰ 佐川急便を「契約者ご本人」が玄関でマイナンバーカードを見せて受け取る</span>
-                <span class="reward-tag">📬 受取完了</span>
-              </div>
-              <div class="check-detail">本人確認配達のため、ご本人がマイナンバーカード（または免許証）を提示して受け取ります。</div>
-            </div>
-          </label>
-
-          <label class="check-item">
-            <input type="checkbox" data-step="d4-2" data-yen="1000" onchange="toggleStep(this)" />
-            <div class="check-content">
-              <div class="check-main-row">
-                <span class="check-main">⑱ 【初期化チェック1】古いPixel 9のおサイフケータイが「未利用（0ブロック）」か確認</span>
-                <span class="reward-tag">🛡️ 査定NG防止①</span>
-              </div>
-              <div class="check-detail">
-                「おサイフケータイ アプリ」→ 左上メニュー → サポート・規約 → <span class="ui-btn">メモリ使用状況</span> が<strong>『未利用（0ブロック）』</strong>ならOK！（残っていれば本体「設定」→「システム」→「リセット オプション」内の <span class="ui-btn">おサイフケータイ メモリ消去</span> を実行）
-              </div>
-            </div>
-          </label>
-
-          <label class="check-item">
-            <input type="checkbox" data-step="d4-3" data-yen="1000" onchange="toggleStep(this)" />
-            <div class="check-content">
-              <div class="check-main-row">
-                <span class="check-main">⑲ 【初期化チェック2】古いPixel 9の「Googleアカウント」を手動で削除する</span>
-                <span class="reward-tag">🛡️ 査定NG防止②</span>
-              </div>
-              <div class="check-detail">
-                古いPixel 9の「設定」→ <span class="ui-btn">パスワードとアカウント</span> → 自分の <code>@gmail.com</code> → <span class="ui-btn">アカウントを削除</span> をタップ（盗難防止ロック作動を防ぎます）。
-              </div>
-            </div>
-          </label>
-
-          <label class="check-item">
-            <input type="checkbox" data-step="d4-4" data-yen="1000" onchange="toggleStep(this)" />
-            <div class="check-content">
-              <div class="check-main-row">
-                <span class="check-main">⑳ 【初期化チェック3】出荷時リセットを実行し、古いソフトバンクSIMを抜く</span>
-                <span class="reward-tag">🧹 完全消去</span>
-              </div>
-              <div class="check-detail">
-                「設定」→ <span class="ui-btn">システム</span> → <span class="ui-btn">リセット オプション</span> → <span class="ui-btn">すべてのデータを消去（出荷時リセット）</span>。初期画面に戻ったら電源を切り、古いソフトバンクSIMカードを抜いて破棄します（空トレイは戻す）。
-              </div>
-            </div>
-          </label>
-
-          <label class="check-item">
-            <input type="checkbox" data-step="d4-5" data-yen="500" onchange="toggleStep(this)" />
-            <div class="check-content">
-              <div class="check-main-row">
-                <span class="check-main">㉑ プチプチ袋に「Pixel 9本体のみ」と記入済みの申込書を入れる</span>
-                <span class="reward-tag">📦 梱包完了</span>
-              </div>
-              <div class="check-detail">外箱や充電ケーブルは不要です（本体のみ入れます）。</div>
-            </div>
-          </label>
-
-          <label class="check-item">
-            <input type="checkbox" data-step="d4-6" data-yen="5500" onchange="toggleStep(this)" />
-            <div class="check-content">
-              <div class="check-main-row">
-                <span class="check-main">㉒ 控えシール（追跡番号）を剥がして保管し、郵便ポストへ投函！</span>
-                <span class="reward-tag">🎊 残債免除 ¥170,000達成！</span>
-              </div>
-              <div class="check-detail">
-                査定完了メールが届けばPixel 9の残り24回分が完全0円になり全工程クリアです！
-              </div>
-            </div>
-          </label>
-        </div>
-      </div>
-    </section>
+    <footer class="footer-note">
+      個人専用メモ（検索エンジン非公開設定 <code>noindex, nofollow</code> 済み）｜社内日報・共有台帳には一切連携されません。<br />
+      ※価格・キャンペーン・ポイント付与条件は2026年12月26日確認時点の情報です。申込前に必ず各公式サイトの最新表示をご確認ください。
+    </footer>
   </main>
 
   <script>
-    const STORAGE_CHECKS = "pixel11_ahamo_checks_v1";
-    const STORAGE_MEMOS = "pixel11_ahamo_memos_v1";
-    const BASE_YEN = 15000; // Endowed progress: 調査・プラン確定分として最初から¥15,000ロック済！
+    const KEY_CHECKS = "pixelReverseGuideChecks_v1";
+    const KEY_MEMOS = "pixelReverseGuideMemos_v1";
 
-    let timerInterval = null;
-    let remainingSec = 20 * 60;
-
-    function updateDeadlineClock() {
-      // 注文推奨リミット: 2026-11-25 23:59:59 JST (+09:00)
-      const deadline = new Date("2026-11-25T23:59:59+09:00").getTime();
-      const now = Date.now();
-      const diff = deadline - now;
-      const el = document.getElementById("deadline-clock");
-      if (!el) return;
-      if (diff <= 0) {
-        el.textContent = "本日中の注文が最優先！";
-        return;
-      }
-      const hours = Math.floor(diff / (1000 * 60 * 60));
-      const mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-      const secs = Math.floor((diff % (1000 * 60)) / 1000);
-      el.textContent =
-        "残り " +
-        hours +
-        "時間 " +
-        String(mins).padStart(2, "0") +
-        "分 " +
-        String(secs).padStart(2, "0") +
-        "秒";
-    }
-
-    function startFocusSprint() {
-      filterDay("1");
-      const firstCard = document.getElementById("first-step-card");
-      if (firstCard) {
-        firstCard.scrollIntoView({ behavior: "smooth", block: "center" });
-      }
-      const btn = document.getElementById("ignite-btn");
-      const disp = document.getElementById("timer-display");
-      disp.style.display = "inline-block";
-      btn.textContent = "🔥 集中モード稼働中！まずは①をタップ";
-      if (timerInterval) return;
-      timerInterval = setInterval(() => {
-        if (remainingSec > 0) {
-          remainingSec--;
-          const m = String(Math.floor(remainingSec / 60)).padStart(2, "0");
-          const s = String(remainingSec % 60).padStart(2, "0");
-          disp.textContent = "⏱️ " + m + ":" + s;
-        } else {
-          clearInterval(timerInterval);
-          disp.textContent = "⏰ ナイスファイト！";
-        }
-      }, 1000);
-    }
-
-    function updateProgress(animateBump) {
-      const allBoxes = document.querySelectorAll('input[type="checkbox"][data-step]');
-      const d1Boxes = document.querySelectorAll('#section-day-1 input[type="checkbox"][data-step]');
-      let doneAll = 0;
-      let doneD1 = 0;
-      let yenLocked = BASE_YEN;
-
-      allBoxes.forEach((box) => {
-        const item = box.closest(".check-item");
+    function updateProgress(bump) {
+      const boxes = Array.from(document.querySelectorAll('input.task-check[data-step]'));
+      let done = 0;
+      let yen = 0;
+      boxes.forEach((box) => {
+        const card = box.closest(".task-card");
         if (box.checked) {
-          doneAll++;
-          yenLocked += Number(box.dataset.yen || 0);
-          if (item) item.classList.add("done");
+          done += 1;
+          yen += Number(box.dataset.yen || 0);
+          if (card) card.classList.add("is-done");
         } else {
-          if (item) item.classList.remove("done");
+          if (card) card.classList.remove("is-done");
         }
       });
+      const pct = boxes.length ? Math.round((done / boxes.length) * 100) : 0;
+      document.getElementById("prog-text").textContent = "進み具合 " + done + " / " + boxes.length;
+      document.getElementById("prog-fill").style.width = pct + "%";
 
-      d1Boxes.forEach((b) => {
-        if (b.checked) doneD1++;
-      });
-
-      // Endowed progress: start at 15% (3 virtual steps out of 25) so brain feels momentum immediately
-      const virtualPct = Math.min(100, Math.round(((doneAll + 3.8) / (allBoxes.length + 3.8)) * 100));
-      document.getElementById("progress-badge").textContent =
-        "今日 " + doneD1 + " / 8 完了（全体 " + virtualPct + "%）";
-      document.getElementById("progress-fill").style.width = virtualPct + "%";
-
-      const savEl = document.getElementById("savings-badge");
-      savEl.textContent = "💰 確定節約ロック：¥" + yenLocked.toLocaleString() + " / ¥170,000";
-      if (animateBump) {
-        savEl.classList.add("bump");
-        setTimeout(() => savEl.classList.remove("bump"), 220);
-      }
-
-      const banner = document.getElementById("day1-finish-banner");
-      if (banner) {
-        banner.classList.toggle("show", doneD1 === d1Boxes.length);
+      const pill = document.getElementById("savings-pill");
+      pill.textContent = "💰 防衛・還元ロック：¥" + yen.toLocaleString() + " / 約¥190,000";
+      if (bump) {
+        pill.classList.add("bump");
+        setTimeout(() => pill.classList.remove("bump"), 220);
       }
     }
 
     function toggleStep(box) {
       try {
-        const saved = JSON.parse(localStorage.getItem(STORAGE_CHECKS) || "{}");
+        const saved = JSON.parse(localStorage.getItem(KEY_CHECKS) || "{}");
         saved[box.dataset.step] = box.checked;
-        localStorage.setItem(STORAGE_CHECKS, JSON.stringify(saved));
+        localStorage.setItem(KEY_CHECKS, JSON.stringify(saved));
       } catch (e) {}
       updateProgress(true);
     }
 
+    function saveMemos() {
+      try {
+        localStorage.setItem(KEY_MEMOS, JSON.stringify({
+          cutoff: document.getElementById("memo-cutoff").value,
+          order: document.getElementById("memo-order").value,
+          track: document.getElementById("memo-track").value
+        }));
+      } catch (e) {}
+    }
+
     function loadState() {
       try {
-        const saved = JSON.parse(localStorage.getItem(STORAGE_CHECKS) || "{}");
-        document.querySelectorAll('input[type="checkbox"][data-step]').forEach((box) => {
-          if (saved[box.dataset.step]) {
-            box.checked = true;
-          }
+        const saved = JSON.parse(localStorage.getItem(KEY_CHECKS) || "{}");
+        document.querySelectorAll('input.task-check[data-step]').forEach((box) => {
+          if (saved[box.dataset.step]) box.checked = true;
         });
-        const memos = JSON.parse(localStorage.getItem(STORAGE_MEMOS) || "{}");
+        const memos = JSON.parse(localStorage.getItem(KEY_MEMOS) || "{}");
         if (memos.cutoff) document.getElementById("memo-cutoff").value = memos.cutoff;
         if (memos.order) document.getElementById("memo-order").value = memos.order;
         if (memos.track) document.getElementById("memo-track").value = memos.track;
@@ -1499,58 +1786,39 @@
       updateProgress(false);
     }
 
-    function saveMemos() {
-      try {
-        const memos = {
-          cutoff: document.getElementById("memo-cutoff").value,
-          order: document.getElementById("memo-order").value,
-          track: document.getElementById("memo-track").value
-        };
-        localStorage.setItem(STORAGE_MEMOS, JSON.stringify(memos));
-      } catch (e) {}
-    }
-
     function resetChecks() {
-      document.querySelectorAll('input[type="checkbox"][data-step]').forEach((box) => {
+      document.querySelectorAll('input.task-check[data-step]').forEach((box) => {
         box.checked = false;
       });
       try {
-        localStorage.removeItem(STORAGE_CHECKS);
+        localStorage.removeItem(KEY_CHECKS);
       } catch (e) {}
       updateProgress(false);
     }
 
-    function filterDay(day) {
+    function filterStep(tab) {
       document.querySelectorAll(".tab-btn").forEach((btn) => {
-        btn.classList.toggle("active", btn.dataset.day === day);
+        btn.classList.toggle("active", btn.dataset.tab === tab);
       });
-      document.querySelectorAll(".day-section").forEach((sec) => {
-        if (day === "all" || sec.dataset.section === day) {
-          sec.classList.remove("hidden-day");
+      document.querySelectorAll(".step-section").forEach((sec) => {
+        if (tab === "all" || sec.dataset.stepSection === tab) {
+          sec.classList.remove("hidden-step");
         } else {
-          sec.classList.add("hidden-day");
+          sec.classList.add("hidden-step");
         }
       });
-      const promptEl = document.getElementById("next-days-prompt");
-      if (promptEl) {
-        promptEl.style.display = day === "1" ? "block" : "none";
-      }
-      if (day !== "all") {
-        const target = document.getElementById("section-day-" + day);
-        if (target) {
-          target.scrollIntoView({ behavior: "smooth", block: "start" });
-        }
+      if (tab !== "all") {
+        const target = document.getElementById("step-" + tab);
+        if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
       }
     }
 
     function printAll() {
-      filterDay("all");
+      filterStep("all");
       window.print();
     }
 
     loadState();
-    updateDeadlineClock();
-    setInterval(updateDeadlineClock, 1000);
   </script>
 </body>
 </html>
