@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="robots" content="noindex, nofollow" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <title>スマホ買い替え「3ステップ逆転プラン」図解教科書（12/26最新版）</title>
   <meta name="description" content="分割審査に落ちても大丈夫。小学生でもわかる赤丸タップ図解・実機写真・公式直リンク付きの3ステップ逆転プラン教科書（個人専用・検索非公開）" />
   <style>
@@ -1024,6 +1025,196 @@
         padding: 0;
       }
     }
+
+    .topbar.is-compact { padding: 6px 12px; }
+    .topbar.is-compact .quick-links { display: none; }
+    .topbar.is-compact.menu-open .quick-links { display: flex; }
+    .menu-toggle-btn {
+      display: none;
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 4px 8px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: var(--bg-soft);
+      color: var(--ink);
+      cursor: pointer;
+      white-space: nowrap;
+      font-family: inherit;
+    }
+    .topbar.is-compact .menu-toggle-btn { display: inline-flex; align-items: center; gap: 3px; }
+    .quick-links {
+      flex-wrap: nowrap !important;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: thin;
+      padding-bottom: 2px;
+    }
+    .quick-links .mini-btn { flex: 0 0 auto; white-space: nowrap; }
+    .prog-fill { opacity: 0; transition: width 0.3s ease, opacity 0.2s ease; }
+    .hero-art-cap span { display: inline-block; }
+
+    /* ===== Simulator Card ===== */
+    .sim-card {
+      background: var(--bg-card);
+      border: 2px solid var(--s2);
+      border-radius: 18px;
+      padding: 18px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .sim-head h3 { margin: 0 0 4px; font-size: 17px; font-weight: 900; color: var(--ink); }
+    .sim-head p { margin: 0; font-size: 13px; color: var(--ink-sub); }
+    .sim-label { font-size: 12.5px; font-weight: 800; color: var(--ink-sub); margin-bottom: 6px; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .sim-btn-group { display: grid; grid-template-columns: repeat(2, 1fr); gap: 7px; }
+    .sim-btn-group.cols-3 { grid-template-columns: repeat(3, 1fr); }
+    .sim-opt {
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 800;
+      text-align: left;
+      padding: 9px 10px;
+      border-radius: 10px;
+      border: 1.5px solid var(--line);
+      background: var(--bg-soft);
+      color: var(--ink);
+      cursor: pointer;
+      line-height: 1.35;
+      transition: all 0.12s ease;
+    }
+    .sim-opt.active {
+      border-color: var(--s2);
+      background: #ecfdf5;
+      color: #064e3b;
+      box-shadow: 0 0 0 2px rgba(4, 120, 87, 0.14);
+    }
+    .sim-opt small { display: block; font-size: 11px; font-weight: 700; opacity: 0.85; }
+    .sim-slider { width: 100%; accent-color: var(--s2); cursor: pointer; }
+    .sim-results {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 9px;
+    }
+    .sim-kpi {
+      background: var(--bg-soft);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 10px 11px;
+    }
+    .sim-kpi.highlight {
+      background: #dcfce7;
+      border-color: #86efac;
+    }
+    .sim-kpi-label { font-size: 11px; font-weight: 800; color: var(--ink-muted); margin-bottom: 3px; }
+    .sim-kpi-val { font-size: 17px; font-weight: 900; color: var(--ink); line-height: 1.25; }
+    .sim-kpi.highlight .sim-kpi-val { color: #166534; }
+    .sim-kpi-sub { font-size: 11px; color: var(--ink-sub); margin-top: 2px; line-height: 1.35; }
+    .sim-summary-bar {
+      background: #f0fdf4;
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #14532d;
+      line-height: 1.55;
+    }
+
+    /* ===== App & 2FA Guard Card ===== */
+    .guard-card {
+      background: #fffefb;
+      border: 2px solid #334155;
+      border-radius: 18px;
+      padding: 18px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .guard-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .guard-head h3 { margin: 0; font-size: 16.5px; font-weight: 900; color: #0f172a; }
+    .guard-count {
+      font-size: 12px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: #e2e8f0;
+      color: #1e293b;
+    }
+    .guard-count.all-ok {
+      background: #16a34a;
+      color: #ffffff;
+    }
+    .guard-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 9px;
+    }
+    .guard-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 10px 11px;
+      background: #ffffff;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .guard-item.is-done {
+      background: #f0fdf4;
+      border-color: #86efac;
+    }
+    .guard-chk {
+      appearance: none;
+      -webkit-appearance: none;
+      flex: 0 0 22px;
+      width: 22px;
+      height: 22px;
+      margin-top: 2px;
+      border-radius: 6px;
+      border: 2px solid #64748b;
+      background: #ffffff;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+    }
+    .guard-chk:checked { background: #16a34a; border-color: #16a34a; }
+    .guard-chk:checked::after { content: "✓"; color: #ffffff; font-size: 14px; font-weight: 900; line-height: 1; }
+    .guard-text { font-size: 12.5px; line-height: 1.48; color: var(--ink-sub); }
+    .guard-text strong { display: block; font-size: 13px; color: var(--ink); margin-bottom: 2px; }
+    .guard-banner {
+      display: none;
+      background: #dcfce7;
+      border: 1.5px solid #22c55e;
+      color: #14532d;
+      border-radius: 10px;
+      padding: 9px 12px;
+      font-size: 13px;
+      font-weight: 800;
+      text-align: center;
+    }
+    .guard-banner.show { display: block; }
+
+    @media (max-width: 780px) {
+      .topbar-row { flex-wrap: nowrap; gap: 6px; }
+      .prog-wrap { min-width: 0; gap: 6px; }
+      .prog-label { font-size: 11.5px; }
+      .savings-pill { font-size: 10.5px; padding: 3px 7px; }
+      .sim-btn-group, .sim-btn-group.cols-3, .sim-results, .guard-grid {
+        grid-template-columns: 1fr;
+      }
+      .sim-results { grid-template-columns: repeat(2, 1fr); }
+    }
+
   </style>
 </head>
 <body>
@@ -1038,10 +1229,12 @@
             <div class="prog-fill" id="prog-fill"></div>
           </div>
         </div>
-        <span class="savings-pill" id="savings-pill">💰 防衛・還元ロック：¥0 / 約¥190,000</span>
+        <span class="savings-pill" id="savings-pill">💰 ロック：¥0 / 約19万</span>
+        <button class="menu-toggle-btn" id="menu-toggle-btn" type="button" onclick="toggleCompactMenu()">☰ メニュー</button>
       </div>
       <div class="quick-links">
         <a class="mini-btn" href="./pixel11-master-book.html">📖 Pixel 11 実践プレイブック（Web 12P）</a>
+        <a class="mini-btn" href="./Reverse_Plan_1Page_Sheet.pdf">📄 A4・1枚チェック表PDF</a>
         <a class="mini-btn" href="./Pixel11_Master_Book.pdf">📥 プレイブック A4 PDF</a>
         <button class="mini-btn" type="button" onclick="printAll()">🖨️ この教科書を印刷/PDF保存</button>
         <button class="mini-btn" type="button" onclick="resetChecks()">↺ チェックを消す</button>
@@ -1063,7 +1256,7 @@
       <figure class="hero-art">
         <img src="./assets/reverse-plan-hero.jpg" alt="3ステップ逆転プランのイラスト：1 今のスマホでeSIM、2 新しいスマホを一括購入、3 古いスマホを赤い郵便ポストへ投函" />
         <div class="hero-art-cap">
-          <div class="c1">① 今のPixel 9のまま<br />eSIMに変更＋返却ボタン</div>
+          <div class="c1">① <span>今のPixel 9</span>のまま<br />eSIM＋返却ボタン</div>
           <div class="c2">② 新しいSIMフリー機を<br />一括で買う（審査ゼロ）</div>
           <div class="c3">③ 1月上旬にコピーして<br />古いPixel 9をポストへ</div>
         </div>
@@ -1399,7 +1592,7 @@
           <div class="device-img-box">
             <img src="./assets/device-pixel11.jpg" alt="Google Pixel 11 SIMフリー実機写真（4色）" />
           </div>
-          <h3 class="device-name">Google Pixel 11（256GB・SIMフリー）</h3>
+          <h3 class="device-name">Google Pixel 11<br /><span style="font-size:12.5px;color:var(--ink-muted);font-weight:700;">（256GB・SIMフリー）</span></h3>
           <div class="device-price">
             価格.com最安圏 <strong>約112,500円〜</strong><br />
             Googleストア公式：136,800円<br />
@@ -1422,7 +1615,7 @@
           <div class="device-img-box">
             <img src="./assets/device-pixel10a.jpg" alt="Google Pixel 10a SIMフリー実機写真（4色）" />
           </div>
-          <h3 class="device-name">Google Pixel 10a（SIMフリー）</h3>
+          <h3 class="device-name">Google Pixel 10a<br /><span style="font-size:12.5px;color:var(--ink-muted);font-weight:700;">（128GB・SIMフリー）</span></h3>
           <div class="device-price">
             実売目安（128GB） <strong>約89,800円〜92,800円</strong><br />
             <span style="color:#166534;font-weight:800;">ahamo 20,000pt還元込みで 実質 約7万円前後</span>
@@ -1443,7 +1636,7 @@
           <div class="device-img-box">
             <img src="./assets/device-aquos-sense11.jpg" alt="SHARP AQUOS sense11 SIMフリー実機写真（4色）" />
           </div>
-          <h3 class="device-name">SHARP AQUOS sense11（SIMフリー）</h3>
+          <h3 class="device-name">AQUOS sense11<br /><span style="font-size:12.5px;color:var(--ink-muted);font-weight:700;">（SHARP・SIMフリー）</span></h3>
           <div class="device-price">
             実売目安 <strong>約78,200円〜94,600円</strong><br />
             <span style="color:#c2410c;font-weight:800;">1/14購入まで公式 8,000円キャッシュバック対象！</span><br />
@@ -1479,6 +1672,68 @@
           </p>
         </div>
       </article>
+
+      <!-- 2-Year Cost Simulator -->
+      <section class="sim-card" id="cost-simulator" aria-label="2年間損得シミュレーター">
+        <div class="sim-head">
+          <h3>💰 結局2年間でいくら浮く？「3機種 × 回線」損得シミュレーター</h3>
+          <p>ボタンを押すだけで、<strong>今のソフトバンク継続と比べた2年間の節約額</strong>と<strong>元取れ月数</strong>がすぐ分かります。</p>
+        </div>
+
+        <div>
+          <div class="sim-label"><span>① 選ぶ新スマホ（SIMフリー一括）</span></div>
+          <div class="sim-btn-group">
+            <button type="button" class="sim-opt active" data-sim-dev="pixel11_low" onclick="setSimDevice('pixel11_low')">👑 Pixel 11（最安圏）<small>本体 ¥112,500（CBなし）</small></button>
+            <button type="button" class="sim-opt" data-sim-dev="pixel11_store" onclick="setSimDevice('pixel11_store')">👑 Pixel 11（Google公式）<small>本体 ¥136,800（CBなし）</small></button>
+            <button type="button" class="sim-opt" data-sim-dev="pixel10a" onclick="setSimDevice('pixel10a')">💡 Pixel 10a（128GB）<small>本体 ¥89,800（CBなし）</small></button>
+            <button type="button" class="sim-opt" data-sim-dev="aquos11" onclick="setSimDevice('aquos11')">🪶 AQUOS sense11<small>本体 ¥78,200（1/14迄 ¥8,000 CB）</small></button>
+          </div>
+        </div>
+
+        <div>
+          <div class="sim-label"><span>② 選ぶeSIM回線</span></div>
+          <div class="sim-btn-group cols-3">
+            <button type="button" class="sim-opt active" data-sim-plan="ahamo" onclick="setSimPlan('ahamo')">ahamo 30GB＋5分通話<small>¥2,970/月（初回 20,000pt）</small></button>
+            <button type="button" class="sim-opt" data-sim-plan="linemo30" onclick="setSimPlan('linemo30')">LINEMO 30GB＋5分通話<small>¥2,970/月（SB移行 0pt）</small></button>
+            <button type="button" class="sim-opt" data-sim-plan="linemo3" onclick="setSimPlan('linemo3')">LINEMO 3GB以下<small>¥990/月（SB移行 0pt）</small></button>
+          </div>
+        </div>
+
+        <div>
+          <div class="sim-label">
+            <span>③ 今のソフトバンク月額（目安）</span>
+            <strong id="sim-cur-label" style="color:var(--s2);font-size:14px;">¥6,000 / 月</strong>
+          </div>
+          <input id="sim-cur-slider" class="sim-slider" type="range" min="4500" max="9500" step="500" value="6000" oninput="renderSim()" />
+        </div>
+
+        <div class="sim-results">
+          <div class="sim-kpi">
+            <div class="sim-kpi-label">① 実質本体負担</div>
+            <div class="sim-kpi-val" id="sim-net-device">¥92,500</div>
+            <div class="sim-kpi-sub" id="sim-net-device-sub">本体 − 特典 ¥20,000</div>
+          </div>
+          <div class="sim-kpi">
+            <div class="sim-kpi-label">② 毎月のダウン額</div>
+            <div class="sim-kpi-val" id="sim-monthly-save">−¥3,030/月</div>
+            <div class="sim-kpi-sub" id="sim-24m-comm">24ヶ月で ¥72,720 浮く</div>
+          </div>
+          <div class="sim-kpi highlight">
+            <div class="sim-kpi-label">③ 2年間トータル節約</div>
+            <div class="sim-kpi-val" id="sim-total-save">+¥150,220</div>
+            <div class="sim-kpi-sub">残債¥17万免除込み・現状比</div>
+          </div>
+          <div class="sim-kpi">
+            <div class="sim-kpi-label">④ 実質元取れ目安</div>
+            <div class="sim-kpi-val" id="sim-payback">約31ヶ月</div>
+            <div class="sim-kpi-sub">通信費だけで回収する期間</div>
+          </div>
+        </div>
+
+        <div class="sim-summary-bar" id="sim-summary-bar"></div>
+        <div style="font-size:11.5px;color:var(--ink-muted);">※比較の基準：「今のまま何もせずPixel 9を継続した場合（現月額×24ヶ月＋新トクするサポート未利用時の残債目安 ¥170,000）」。実際の残債・割引・ポイントはMy SoftBankおよび各社公式の最新条件をご確認ください。</div>
+      </section>
+
     </section>
 
     <!-- ================================================================ -->
@@ -1632,6 +1887,45 @@
         </div>
       </article>
 
+
+      <!-- App & 2FA Migration Guard (6 items) -->
+      <section class="guard-card" id="app-guard" aria-label="アプリと2段階認証の引き継ぎ漏れゼロ表">
+        <div class="guard-head">
+          <h3>🛡️ 初期化前の最終防衛！「アプリ＆2段階認証 引き継ぎ漏れゼロ表」</h3>
+          <span class="guard-count" id="guard-count">安全確認 0 / 6</span>
+        </div>
+        <p style="margin:0;font-size:13px;color:var(--ink-sub);">
+          返却で一番怖いのは「初期化した後に銀行や認証アプリに入れない！」事故です。<strong>古いPixel 9を初期化する前に、この6つを全部チェック</strong>してください。
+        </p>
+        <div class="guard-grid">
+          <label class="guard-item" data-guard-card="g1">
+            <input class="guard-chk" type="checkbox" data-app-guard="g1" onchange="toggleGuard(this)" />
+            <span class="guard-text"><strong>🏦 三井住友銀行（SMBC）・決済アプリ</strong>新スマホでログインし「ワンタイムパスワード／パスキー（生体認証）」を有効化済み</span>
+          </label>
+          <label class="guard-item" data-guard-card="g2">
+            <input class="guard-chk" type="checkbox" data-app-guard="g2" onchange="toggleGuard(this)" />
+            <span class="guard-text"><strong>💳 Googleウォレット＆交通系IC</strong>新スマホで交通系ICを受け取り済み＆カードのSMS認証を済ませてタッチ決済OK</span>
+          </label>
+          <label class="guard-item" data-guard-card="g3">
+            <input class="guard-chk" type="checkbox" data-app-guard="g3" onchange="toggleGuard(this)" />
+            <span class="guard-text"><strong>🔑 Googleアカウント（仕事用・個人用）</strong>使うアカウントをすべて新スマホの「設定＞パスワードとアカウント」に追加済み</span>
+          </label>
+          <label class="guard-item" data-guard-card="g4">
+            <input class="guard-chk" type="checkbox" data-app-guard="g4" onchange="toggleGuard(this)" />
+            <span class="guard-text"><strong>🔐 2段階認証アプリ（Authenticator等）</strong>利用中の場合、旧スマホの「アカウントのエクスポート（QR）」で新スマホへ移行済み</span>
+          </label>
+          <label class="guard-item" data-guard-card="g5">
+            <input class="guard-chk" type="checkbox" data-app-guard="g5" onchange="toggleGuard(this)" />
+            <span class="guard-text"><strong>🏢 サイボウズ Office・管理コックピット</strong>新スマホのChromeからいつもの画面へログイン＆表示できることを1回確認済み</span>
+          </label>
+          <label class="guard-item" data-guard-card="g6">
+            <input class="guard-chk" type="checkbox" data-app-guard="g6" onchange="toggleGuard(this)" />
+            <span class="guard-text"><strong>💬 LINE・PayPay・dポイントアプリ</strong>LINEトーク復元＆PayPay残高を確認し、20,000pt受取用の同じdアカウントにログイン済み</span>
+          </label>
+        </div>
+        <div class="guard-banner" id="guard-banner">🛡️ 引き継ぎ事故ゼロ確認 6 / 6 クリア！これで安心してPixel 9を初期化できます！</div>
+      </section>
+
       <!-- Check 12 -->
       <article class="task-card" data-card="c12">
         <div class="task-head">
@@ -1726,6 +2020,90 @@
   <script>
     const KEY_CHECKS = "pixelReverseGuideChecks_v1";
     const KEY_MEMOS = "pixelReverseGuideMemos_v1";
+    const KEY_GUARD = "pixelReverseGuideAppGuard_v1";
+
+    const SIM_DEVICES = {
+      pixel11_low:   { name: "Pixel 11（最安圏）", price: 112500, cb: 0 },
+      pixel11_store: { name: "Pixel 11（Google公式）", price: 136800, cb: 0 },
+      pixel10a:      { name: "Pixel 10a（128GB）", price: 89800, cb: 0 },
+      aquos11:       { name: "AQUOS sense11", price: 78200, cb: 8000 }
+    };
+    const SIM_PLANS = {
+      ahamo:    { name: "ahamo 30GB＋5分通話", fee: 2970, pt: 20000 },
+      linemo30: { name: "LINEMO 30GB＋5分通話", fee: 2970, pt: 0 },
+      linemo3:  { name: "LINEMO 3GB以下", fee: 990, pt: 0 }
+    };
+    let simDev = "pixel11_low";
+    let simPlan = "ahamo";
+
+    function setSimDevice(k) {
+      simDev = k;
+      document.querySelectorAll("[data-sim-dev]").forEach((b) => b.classList.toggle("active", b.dataset.simDev === k));
+      renderSim();
+    }
+    function setSimPlan(k) {
+      simPlan = k;
+      document.querySelectorAll("[data-sim-plan]").forEach((b) => b.classList.toggle("active", b.dataset.simPlan === k));
+      renderSim();
+    }
+    function renderSim() {
+      const dev = SIM_DEVICES[simDev];
+      const plan = SIM_PLANS[simPlan];
+      const curFee = Number(document.getElementById("sim-cur-slider").value || 6000);
+      document.getElementById("sim-cur-label").textContent = "¥" + curFee.toLocaleString() + " / 月";
+
+      const totalBenefit = dev.cb + plan.pt;
+      const netDevice = Math.max(0, dev.price - totalBenefit);
+      const monthlySave = curFee - plan.fee;
+      const comm24mSave = monthlySave * 24;
+      const residualExempt = 170000;
+      const stayTotal24 = curFee * 24 + residualExempt;
+      const switchTotal24 = plan.fee * 24 + netDevice;
+      const total24Save = stayTotal24 - switchTotal24;
+
+      document.getElementById("sim-net-device").textContent = "¥" + netDevice.toLocaleString();
+      document.getElementById("sim-net-device-sub").textContent = "本体¥" + dev.price.toLocaleString() + " − 特典¥" + totalBenefit.toLocaleString();
+      document.getElementById("sim-monthly-save").textContent = (monthlySave >= 0 ? "−¥" : "+¥") + Math.abs(monthlySave).toLocaleString() + "/月";
+      document.getElementById("sim-24m-comm").textContent = "24ヶ月で ¥" + comm24mSave.toLocaleString() + " 浮く";
+      document.getElementById("sim-total-save").textContent = (total24Save >= 0 ? "+¥" : "−¥") + Math.abs(total24Save).toLocaleString();
+
+      let paybackTxt = "—";
+      if (monthlySave > 0) {
+        const months = Math.ceil(netDevice / monthlySave);
+        paybackTxt = "約" + months + "ヶ月";
+      }
+      document.getElementById("sim-payback").textContent = paybackTxt;
+      document.getElementById("sim-summary-bar").innerHTML =
+        "💡 <strong>" + dev.name + " ＋ " + plan.name + "</strong> の場合：2年後も<strong>返却不要で端末が手元に残る</strong>うえ、何もしない場合と比べてトータル <strong>" +
+        (total24Save >= 0 ? "+" : "−") + "¥" + Math.abs(total24Save).toLocaleString() +
+        " お得</strong>です！（※うちPixel 9残債免除 約¥170,000＋特典 ¥" + totalBenefit.toLocaleString() + "）";
+    }
+
+    function updateGuard() {
+      const boxes = Array.from(document.querySelectorAll("input.guard-chk[data-app-guard]"));
+      let done = 0;
+      boxes.forEach((b) => {
+        const item = b.closest(".guard-item");
+        if (b.checked) { done += 1; if (item) item.classList.add("is-done"); }
+        else { if (item) item.classList.remove("is-done"); }
+      });
+      const countEl = document.getElementById("guard-count");
+      const bannerEl = document.getElementById("guard-banner");
+      if (countEl) {
+        countEl.textContent = "安全確認 " + done + " / " + boxes.length;
+        countEl.classList.toggle("all-ok", done === boxes.length);
+      }
+      if (bannerEl) bannerEl.classList.toggle("show", done === boxes.length);
+    }
+
+    function toggleGuard(box) {
+      try {
+        const saved = JSON.parse(localStorage.getItem(KEY_GUARD) || "{}");
+        saved[box.dataset.appGuard] = box.checked;
+        localStorage.setItem(KEY_GUARD, JSON.stringify(saved));
+      } catch (e) {}
+      updateGuard();
+    }
 
     function updateProgress(bump) {
       const boxes = Array.from(document.querySelectorAll('input.task-check[data-step]'));
@@ -1743,10 +2121,15 @@
       });
       const pct = boxes.length ? Math.round((done / boxes.length) * 100) : 0;
       document.getElementById("prog-text").textContent = "進み具合 " + done + " / " + boxes.length;
-      document.getElementById("prog-fill").style.width = pct + "%";
+      const fill = document.getElementById("prog-fill");
+      fill.style.width = pct + "%";
+      fill.style.opacity = pct === 0 ? "0" : "1";
 
+      const isNarrow = window.innerWidth <= 780;
       const pill = document.getElementById("savings-pill");
-      pill.textContent = "💰 防衛・還元ロック：¥" + yen.toLocaleString() + " / 約¥190,000";
+      pill.textContent = isNarrow
+        ? ("💰 ¥" + yen.toLocaleString() + " / 約19万")
+        : ("💰 防衛・還元ロック：¥" + yen.toLocaleString() + " / 約¥190,000");
       if (bump) {
         pill.classList.add("bump");
         setTimeout(() => pill.classList.remove("bump"), 220);
@@ -1778,22 +2161,29 @@
         document.querySelectorAll('input.task-check[data-step]').forEach((box) => {
           if (saved[box.dataset.step]) box.checked = true;
         });
+        const gsaved = JSON.parse(localStorage.getItem(KEY_GUARD) || "{}");
+        document.querySelectorAll('input.guard-chk[data-app-guard]').forEach((box) => {
+          if (gsaved[box.dataset.appGuard]) box.checked = true;
+        });
         const memos = JSON.parse(localStorage.getItem(KEY_MEMOS) || "{}");
         if (memos.cutoff) document.getElementById("memo-cutoff").value = memos.cutoff;
         if (memos.order) document.getElementById("memo-order").value = memos.order;
         if (memos.track) document.getElementById("memo-track").value = memos.track;
       } catch (e) {}
       updateProgress(false);
+      updateGuard();
+      renderSim();
     }
 
     function resetChecks() {
-      document.querySelectorAll('input.task-check[data-step]').forEach((box) => {
-        box.checked = false;
-      });
+      document.querySelectorAll('input.task-check[data-step]').forEach((box) => { box.checked = false; });
+      document.querySelectorAll('input.guard-chk[data-app-guard]').forEach((box) => { box.checked = false; });
       try {
         localStorage.removeItem(KEY_CHECKS);
+        localStorage.removeItem(KEY_GUARD);
       } catch (e) {}
       updateProgress(false);
+      updateGuard();
     }
 
     function filterStep(tab) {
@@ -1813,12 +2203,31 @@
       }
     }
 
+    function toggleCompactMenu() {
+      const tb = document.querySelector(".topbar");
+      if (tb) tb.classList.toggle("menu-open");
+    }
+
+    function onScrollCompact() {
+      const tb = document.querySelector(".topbar");
+      if (!tb) return;
+      if (window.scrollY > 90) {
+        tb.classList.add("is-compact");
+      } else {
+        tb.classList.remove("is-compact");
+        tb.classList.remove("menu-open");
+      }
+    }
+
     function printAll() {
       filterStep("all");
       window.print();
     }
 
+    window.addEventListener("scroll", onScrollCompact, { passive: true });
+    window.addEventListener("resize", () => updateProgress(false), { passive: true });
     loadState();
+    onScrollCompact();
   </script>
 </body>
 </html>
